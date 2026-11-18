@@ -1,0 +1,7 @@
+-- Extract as geojson: ogr2ogr -f "GeoJSON" gc4308003.addresses_all.geojson PG:"host=localhost dbname=ibge_censo2022_addr_coord user=postgres password=postgres" "gc4308003.addresses_all"
+
+-- Export sql: pg_dump -h localhost -U postgres -d ibge_censo2022_addr_coord   -t city_blocks.city_blocks_with_postal_code   --format=plain   --encoding=UTF8   --no-owner   --no-privileges   --column-inserts   --disable-triggers   --if-exists   --clean   > city_blocks_city_blocks_with_postal_code.sql
+
+-- Run sql file from bash: sudo -u postgres PGPASSWORD='postgres' psql -h localhost -U postgres -d ibge_censo2022_addr_coord -f filename.sql
+
+-- Max compression: xz -k9 filename

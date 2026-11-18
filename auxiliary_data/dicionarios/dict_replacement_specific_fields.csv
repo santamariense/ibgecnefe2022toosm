@@ -1,0 +1,1358 @@
+replace_from,replace_to,replace_to_alt,occurrences_on_osm,occurrences_on_cnefe,restrict_to_area,rule,word_or_expression,source
+10A TRAVESSA,10ª Travessa,Décima Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+11A TRAVESSA,11ª Travessa,Décima Primeira Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+12A TRAVESSA,12ª Travessa,Décima Segunda Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+13A TRAVESSA,13ª Travessa,Décima Terceira Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+14A TRAVESSA,14ª Travessa,Décima Quarta Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+15A TRAVESSA,15ª Travessa,Décima Quinta Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+16A TRAVESSA,16ª Travessa,Décima Sexta Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+17A TRAVESSA,17ª Travessa,Décima Sétima Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+18A TRAVESSA,18ª Travessa,Décima Oitava Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+1A AVENIDA,1ª Avenida,Primeira Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+1A PARALELA,1ª Paralela,Primeira Paralela,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+1A RUA,1ª Rua,Primeira Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+1A SUBIDA,1ª Subida,Primeira Subida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+1A TRAVESSA,1ª Travessa,Primeira Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+1A TRAVESSA DA AVENIDA,1ª Travessa da Avenida,Primeira Travessa da Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+1A TRAVESSA DA RODOVIA,1ª Travessa da Rodovia,Primeira Travessa da Rodovia,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+1A TRAVESSA DA RUA,1ª Travessa da Rua,Primeira Travessa da Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+1A VILA,1ª Vila,Primeira Vila,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+1O BECO,1º Beco,Primeiro Beco,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+20A TRAVESSA,20ª Travessa,Vigésima Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+2A AVENIDA,2ª Avenida,Segunda Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+2A PARALELA,2ª Paralela,Segunda Paralela,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+2A RUA,2ª Rua,Segunda Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+2A SUBIDA,2ª Subida,Segunda Subida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+2A TRAVESSA,2ª Travessa,Segunda Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+2A TRAVESSA DA AVENIDA,2ª Travessa da Avenida,Segunda Travessa da Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+2A TRAVESSA DA RODOVIA,2ª Travessa da Rodovia,Segunda Travessa da Rodovia,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+2A TRAVESSA DA RUA,2ª Travessa da Rua,Segunda Travessa da Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+2O BECO,2º Beco,Segundo Beco,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+3A AVENIDA,3ª Avenida,Terceira Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+3A RUA,3ª Rua,Terceira Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+3A TRAVESSA,3ª Travessa,Terceira Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+3A TRAVESSA DA AVENIDA,3ª Travessa da Avenida,Terceira Travessa da Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+3A TRAVESSA DA RUA,3ª Travessa da Rua,Terceira Travessa da Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+3O BECO,3º Beco,Terceiro Beco,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+4A AVENIDA,4ª Avenida,Quarta Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+4A RUA,4ª Rua,Quarta Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+4A SUBIDA,4ª Subida,Quarta Subida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+4A TRAVESSA,4ª Travessa,Quarta Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+4A TRAVESSA DA AVENIDA,4ª Travessa da Avenida,Quarta Travessa da Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+4A TRAVESSA DA RUA,4ª Travessa da Rua,Quarta Travessa da Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+4O BECO,4º Beco,Quarto Beco,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+5A AVENIDA,5ª Avenida,Quinta Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+5A RUA,5ª Rua,Quinta Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+5A TRAVESSA,5ª Travessa,Quinta Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+5A TRAVESSA DA AVENIDA,5ª Travessa da Avenida,Quinta Travessa da Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+5A TRAVESSA DA RUA,5ª Travessa da Rua,Quinta Travessa da Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+5O BECO,5º Beco,Quinto Beco,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+6A AVENIDA,6ª Avenida,Sexta Avenida,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+6A RUA,6ª Rua,Sexta Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+6A TRAVESSA,6ª Travessa,Sexta Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+7A TRAVESSA,7ª Travessa,Sétima Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+8A RUA,8ª Rua,Oitava Rua,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+8A TRAVESSA,8ª Travessa,Oitava Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+9A TRAVESSA,9ª Travessa,Nona Travessa,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ACESSO,Acesso,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ACESSO LOCAL,Acesso Local,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ALAMEDA,Alameda,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ANEL,Anel,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ANEL VIARIO,Anel Viario,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ANTIGA ESTRADA,Antiga Estrada,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ARTERIA,Artéria,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ATALHO,Atalho,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+AVENIDA,Avenida,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+AVENIDA CONTORNO,Avenida Contorno,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+AVENIDA MARGINAL,Avenida Marginal,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+AVENIDA PERIMETRAL,Avenida Perimetral,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+BALAO,Balão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BECO,Beco,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BEIRA,Beira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BEIRADA,Beirada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BOULEVARD,Boulevard,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BULEVAR,Bulevar,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CALCADA,Calçada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CALCADAO,Calçadão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CAMINHO,Caminho,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CANTEIRO,Canteiro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CICLOVIA,Ciclovia,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CIRCULAR,Circular,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CONTINUACAO,Continuação,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CONTORNO,Contorno,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CORREDOR,Corredor,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CRUZAMENTO,Cruzamento,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+DESCIDA,Descida,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+DESVIO,Desvio,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+EIXO,Eixo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ELEVADO,Elevado,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ENTRADA,Entrada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ENTRADA PARTICULAR,Entrada Particular,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ENTRONCAMENTO,Entroncamento,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESCADA,Escada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESCADAO,Escadão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESCADARIA,Escadaria,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESCADINHA,Escadinha,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESQUINA,Esquina,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESTACIONAMENTO,Estacionamento,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESTRADA,Estrada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESTRADA ANTIGA,Estrada Antiga,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ESTRADA DE FERRO,Estrada de Ferro,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ESTRADA DE LIGACAO,Estrada de Ligação,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ESTRADA DE SERVIDAO,Estrada de Servidão,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ESTRADA ESTADUAL,Estrada Estadual,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ESTRADA INTERMUNICIPAL,Estrada Intermunicipal,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ESTRADA MUNICIPAL,Estrada Municipal,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ESTRADA NOVA,Estrada Nova,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ESTRADA PARTICULAR,Estrada Particular,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ESTRADA VELHA,Estrada Velha,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ESTRADA VICINAL,Estrada Vicinal,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+EXTENSAO,Extensão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FAIXA,Faixa,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FERROVIA,Ferrovia,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+GALERIA,Galeria,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+JARDINETE,Jardinete,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LADEIRA,Ladeira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LARGO,Largo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LATERAL,Lateral,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MARGINAL,Marginal,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PARALELA,Paralela,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PARTICULAR,Particular,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PASSAGEM,Passagem,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PASSAGEM DE PEDESTRES,Passagem de Pedestres,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+PASSARELA,Passarela,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PASSEIO,Passeio,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PRACA,Praça,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PROJECAO,Projeção,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PROJETADA,Projetada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PROLONGAMENTO,Prolongamento,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RAMAL,Ramal,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RAMPA,Rampa,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RETORNO,Retorno,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RODO ANEL,Rodo Anel,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+RODOVIA,Rodovia,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ROTATORIA,Rotatória,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ROTULA,Rótula,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RUA,Rua,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RUA DE LIGACAO,Rua de Ligação,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+RUA DE PEDESTRE,Rua de Pedestre,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+RUA PARTICULAR,Rua Particular,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+RUA PRINCIPAL,Rua Principal,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+RUA PROJETADA,Rua Projetada,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+RUELA,Ruela,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SAIDA,Saida,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SERVIDAO,Servidão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SERVIDAO DE PASSAGEM,Servidão de Passagem,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+SUBIDA,Subida,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TRANSVERSAL,Transversal,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TRAVESSA,Travessa,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TRAVESSAO,Travessão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TRAVESSA PARTICULAR,Travessa Particular,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+TRAVESSIA,Travessia,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TRECHO,Trecho,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TRILHA,Trilha,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TRILHO,Trilho,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TRILHOS,Trilhos,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TRINCHEIRA,Trincheira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TUNEL,Tunel,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VIA,Via,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VIA COLETORA,Via Coletora,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+VIA DE ACESSO,Via de Acesso,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+VIA DE PEDESTRE,Via de Pedestre,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+VIA DE PEDESTRES,Via de Pedestres,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+VIADUTO,Viaduto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VIA EXPRESSA,Via Expressa,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+VIA MARGINAL,Via Marginal,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+VICINAL,Vicinal,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VIELA,Viela,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VOLTA,Volta,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ACAMPAMENTO,Acampamento,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ACUDE,Açude,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ADRO,Adro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+AEROPORTO,Aeroporto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+AFLUENTE,Afluente,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+AGLOMERADO,Aglomerado,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+AGROVILA,Agrovila,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ALAGADO,Alagado,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ALDEIA,Aldeia,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ALEIA,Aleia,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ALTO,Alto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+AREA,Area,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+AREAL,Areal,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+AREA VERDE,Area Verde,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+ARRAIAL,Arraial,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ARROIO,Arroio,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ASSENTAMENTO,Assentamento,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ATERRO,Aterro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+AUTODROMO,Autódromo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BAIA,Baía,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BAIRRO,Bairro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BAIXA,Baixa,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BAIXADA,Baixada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BAIXADAO,Baixadão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BAIXAO,Baixão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BAIXO,Baixo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BALNEARIO,Balneário,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BARRA,Barra,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BARRAGEM,Barragem,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BARRANCA,Barranca,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BARRANCO,Barranco,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BARREIRO,Barreiro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BARRO,Barro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BOCAINA,Bocaina,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BOQUEIRAO,Boqueirão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BOSQUE,Bosque,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BREJO,Brejo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BURACO,Buraco,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CABECEIRA,Cabeceira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CACHOEIRA,Cachoeira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CACHOEIRINHA,Cachoeirinha,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CAIS,Cais,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CAMPO,Campo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CANAL,Canal,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CAPAO,Capão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CAPOEIRA,Capoeira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CENTRAL,Central,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CENTRO,Centro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CERCA,Cerca,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CERRADO,Cerrado,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CERRO,Cerro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CHACARA,Chácara,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CHAPADA,Chapada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CHAPADAO,Chapadão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CHARCO,Charco,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+COHAB,Cohab,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+COLINA,Colina,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+COLONIA,Colônia,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+COMUNIDADE,Comunidade,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CONDOMINIO,Condomínio,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CONDOMINIO RESIDENCIAL,Condomínio Residencial,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+CONJUNTO,Conjunto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+CONJUNTO HABITACIONAL,Conjunto Habitacional,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+CONJUNTO RESIDENCIAL,Conjunto Residencial,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+CORREGO,Córrego,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+COSTA,Costa,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+COXILHA,Coxilha,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+DIQUE,Dique,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+DISTRITO,Distrito,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+DIVISA,Divisa,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+DIVISAO,Divisão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+DIVISOR,Divisor,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+EDIFICIO,Edifício,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ENCOSTA,Encosta,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ENGENHO,Engenho,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ENSEADA,Enseada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ENTREPOSTO,Entreposto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESPIGAO,Espigão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESPLANADA,Esplanada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESTACAO,Estação,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESTADIO,Estádio,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ESTANCIA,Estância,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FAVELA,Favela,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FAZENDA,Fazenda,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FEIRA,Feira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FINAL,Final,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FONTE,Fonte,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FORTALEZA,Fortaleza,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FORTE,Forte,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FREGUESIA,Freguesia,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FUNDOS,Fundos,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FURO,Furo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+GAMELEIRA,Gameleira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+GARIMPO,Garimpo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+GLEBA,Gleba,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+GRANJA,Granja,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+GROTA,Grota,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+HABITACIONAL,Habitacional,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+HARAS,Haras,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+HIPODROMO,Hipódromo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+HORTO,Horto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+IGARAPE,Igarapé,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ILHA,Ilha,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+INVASAO,Invasão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+JARDIM,Jardim,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LADO,Lado,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LAGO,Lago,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LAGOA,Lagoa,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LAGOINHA,Lagoinha,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LAMEIRA,Lameira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LEITO,Leito,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LIGACAO,Ligação,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LIMEIRA,Limeira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LIMITE,Limite,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LIMITES,Limites,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LINHA,Linha,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LOTE,Lote,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LOTEAMENTO,Loteamento,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+LUGAREJO,Lugarejo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MALOCA,Maloca,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MANANCIAL,Manancial,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MANGUE,Mangue,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MARGEM,Margem,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MARGENS,Margens,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MARINA,Marina,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MATA,Mata,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MATO,Mato,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MODULO,Módulo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MONTE,Monte,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MORRO,Morro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+MURO,Muro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+NUCLEO,Núcleo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+NUCLEO RURAL,Núcleo Rural,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+OCA,Oca,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+OLEODUTO,Oleoduto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+OLHO,Olho,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+OLHOS,Olhos,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ORLA,Orla,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+OUTROS,Outros,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PACO,Paco,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PALAFITA,Palafita,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PANTANO,Pântano,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PARADA,Parada,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PARADOURO,Paradouro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PARQUE,Parque,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PARQUE MUNICIPAL,Parque Municipal,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+PARQUE RESIDENCIAL,Parque Residencial,,,,,NOM_TIPO_SEGLOGR,expression,santamariense
+PASSO,Passo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PASTO,Pasto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PATIO,Pátio,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PAVILHAO,Pavilhão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PEDRA,Pedra,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PEDRAS,Pedras,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PEDREIRA,Pedreira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PENHASCO,Penhasco,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PERIMETRAL,Perimetral,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PERIMETRO,Perímetro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PLANALTO,Planalto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PLATAFORMA,Plataforma,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PONTA,Ponta,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PONTE,Ponte,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PONTO,Ponto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PORTO,Porto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+POSTO,Posto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+POVOADO,Povoado,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PRAIA,Praia,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PROJETO,Projeto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+PROPRIEDADE,Propriedade,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+QUARTEIRAO,Quarteirão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+QUILOMBO,Quilombo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+QUILOMETRO,Quilômetro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+QUINTA,Quinta,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+QUINTAS,Quintas,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RANCHO,Rancho,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RECANTO,Recanto,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+REGIAO,Região,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+REPRESA,Represa,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RESIDENCIAL,Residencial,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RETA,Reta,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RETIRO,Retiro,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RIACHAO,Riachão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RIACHO,Riacho,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RIBANCEIRA,Ribanceira,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RIBEIRAO,Ribeirão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RINCAO,Rincão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+RIO,Rio,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ROCHA,Rocha,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ROCHEDO,Rochedo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SACO,Saco,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SANGA,Sanga,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SEDE,Sede,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SERINGAL,Seringal,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SERRA,Serra,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SERTAO,Sertão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SETA,Seta,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SETOR,Setor,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SITIO,Sítio,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SOPE,Sopé,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TAPERA,Tapera,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TERMINAL,Terminal,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TERRA,Terra,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TERRENO,Terreno,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TERRENOS,Terrenos,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+TREVO,Trevo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+UNIDADE,Unidade,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+USINA,Usina,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VALA,Vala,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VALAO,Valão,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VALE,Vale,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VARGEM,Vargem,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VARIANTE,Variante,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VARZEA,Várzea,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VEREDA,Vereda,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VERTENTE,Vertente,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VILA,Vila,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+VILAREJO,Vilarejo,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ZONA,Zona,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+BLOCO,Bloco,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+EDF,,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+FOLHA,Folha,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+QUADRA,Quadra,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+SUPERQUADRA,Superquadra,,,,,NOM_TIPO_SEGLOGR,word,santamariense
+ABADE,Abade,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ABADESSA,Abadessa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ABOLICIONISTA,Abolicionista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ACADEMICA,Academica,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ACADEMICO,Academico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ADMINISTRADOR,Administrador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ADMINISTRADORA,Administradora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ADMONITOR,Admonitor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ADVOGADA,Advogada,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ADVOGADO,Advogado,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ADVOGADO DOUTOR,Advogado Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+AERONAUTA,Aeronauta,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+AGENTE,Agente,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+AGENTE FISCAL,Agente Fiscal,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+AGENTE POSTAL,Agente Postal,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+AGRICULTOR,Agricultor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+AGRICULTORA,Agricultora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+AGRIMENSOR,Agrimensor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+AGRONOMO,Agrônomo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+AGROPECUARISTA,Agropecuarista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+AJUDANTE,Ajudante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ALCAIDE,Alcaide,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ALCAIDESSA,Alcaidessa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ALFAIATE,Alfaiate,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ALFAQUI,Alfaqui,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ALFERES,Alferes,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ALMIRANTE,Almirante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ALMOCREVE,Almocreve,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ALUNA,Aluna,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ALUNO,Aluno,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ANCIA,Anciã,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ANCIAO,Ancião,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ANJO,Anjo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ANTISTE,Antiste,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ANTROPOLOGO,Antropólogo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+APOSENTADA,Aposentada,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+APOSENTADO,Aposentado,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+APOSTOLO,Apóstolo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+APRESENTADOR,Apresentador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ARABI,Arabi,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ARCANJO,Arcanjo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ARCEBISPO,Arcebispo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ARCEBISPO DOM,Arcebispo Dom,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+ARCIPRESTE,Arcipreste,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ARQUITETA,Arquiteta,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ARQUITETO,Arquiteto,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ARTESAO,Artesão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ARTIFICE,Artifice,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ARTISTA,Artista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ARTISTA PLASTICO,Artista Plástico,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+ASPIRANTE,Aspirante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ASSESSOR,Assessor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ASSESSORA,Assessora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ASSISTENTE SOCIAL,Assistente Social,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+ASTRONOMO,Astrônomo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ATLETA,Atleta,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ATOR,Ator,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ATRIZ,Atriz,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+AVIADOR,Aviador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+AVIADORA,Aviadora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+AVO,Avo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BACHAREL,Bacharel,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BALCONISTA,Balconista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BANCARIA,Bancária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BANCARIO,Bancário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BANDEIRANTE,Bandeirante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BANDEIRANTES,Bandeirantes,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BARAO,Barão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BARONESA,Baronesa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BEATA,Beata,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BEATA MADRE,Beata Madre,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+BEATO,Beato,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BENEMERITO,Benemérito,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BENFEITOR,Benfeitor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BISPO,Bispo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BISPO DOM,Bispo Dom,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+BOMBEIRO,Bombeiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BONZO,Bonzo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BOTO,Boto,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+BRIGADEIRO,Brigadeiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CABO,Cabo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CABOCLA,Cabocla,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CABOCLO,Caboclo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CABO POLICIA MILITAR,Cabo da Polícia Militar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CACADOR,Caçador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CACIQUE,Cacique,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CADETE,Cadete,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CAMARISTA,Camarista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CAMINHONEIRO,Caminhoneiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CANONISA,Canonisa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CANTOR,Cantor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CANTORA,Cantora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CAPATAZ,Capataz,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CAPELAO,Capelão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CAPITAO,Capitão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CAPITAO AVIADOR,Capitão Aviador,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CAPITAO DOUTOR,Capitão Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CAPITAO MOR,Capitão Mor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CAPITAO POLICIA MILITAR,Capitão da Polícia Militar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CAPITAO TENENTE,Capitão Tenente,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CARCEREIRO,Carcereiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CARDEAL,Cardeal,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CARDEAL DOM,Cardeal Dom,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CARMELITA,Carmelita,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CARNAVALESCO,Carnavalesco,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CARPINTEIRO,Carpinteiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CARRETEIRO,Carreteiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CARTEIRO,Carteiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CARTUNISTA,Cartunista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CATEQUISTA,Catequista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CAVALHEIRO,Cavalheiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CENTENARIO,Centenário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CERAMISTA,Ceramista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CHANCELER,Chanceler,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CHEFE,Chefe,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CIDADAO,Cidadão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CIENTISTA,Cientista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CINEASTA,Cineasta,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CIRURGIAO,Cirurgião,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COLETOR,Coletor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COLONIZADOR,Colonizador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COLUNISTA,Colunista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMADRE,Comadre,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMANDANTE,Comandante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMBATENTE,Combatente,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMEDIANTE,Comediante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMENDADEIRA,Comendadeira,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMENDADOR,Comendador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMENDADOR CAPITAO,Comendador Capitão,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+COMENDADOR DOUTOR,Comendador Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+COMERCIANTE,Comerciante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMERCIARIA,Comerciária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMERCIARIO,Comerciário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMISSARIA,Comissária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMISSARIO,Comissário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMODORO,Comodoro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMPOSITOR,Compositor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMUNITARIA,Comunitária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COMUNITARIO,Comunitário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONDE,Conde,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONDESSA,Condessa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONEGO,Cônego,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONFRADE,Confrade,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONSELHEIRA,Conselheira,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONSELHEIRO,Conselheiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONSELHEIRO DOUTOR,Conselheiro Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CONSTRUTOR,Construtor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONSUL,Consul,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONSULESA,Consulesa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONSULTORA,Consultora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONTABILISTA,Contabilista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONTADOR,Contador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONTADORA,Contadora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CONTRA ALMIRANTE,Contra Almirante,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CORNETEIRO,Corneteiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CORONEL,Coronel,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CORONEL AVIADOR,Coronel Aviador,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CORONEL PM,Coronel PM,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+CORREDOR,Corredor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CORRETOR,Corretor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CORRETORA,Corretora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+COSTUREIRA,Costureira,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CRONISTA,Cronista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CUNHADA,Cunhada,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CUNHADO,Cunhado,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CURA,Cura,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CZAR,Czar,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+CZARINA,Czarina,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DEAO,Deão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DEFENSOR PUBLICO,Defensor Público,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+DELEGADA,Delegada,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DELEGADO,Delegado,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DENTISTA,Dentista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DEPUTADA,Deputada,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DEPUTADO,Deputado,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DEPUTADO FEDERAL,Deputado Federal,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+DESBRAVADOR,Desbravador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DESEMBARGADOR,Desembargador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DESEMBARGADORA,Desembargadora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DESEMBARGADOR DOUTOR,Desembargador Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+DESENHISTA,Desenhista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DESPACHANTE,Despachante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DESPORTISTA,Desportista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DETETIVE,Detetive,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DIACONISA,Diaconisa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DIACONO,Diácono,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DICIONARISTA,Dicionarista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DIPLOMATA,Diplomata,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DIRETOR,Diretor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DIRETORA,Diretora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DOGE,Doge,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DOGESA,Dogesa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DOM,Dom,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DOMESTICA,Doméstica,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DOMINICANO,Dominicano,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DONA,Dona,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DONA SINHA,Dona Sinhá,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+DOUTOR,Doutor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DOUTORA,Doutora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DOUTOR PROFESSOR,Doutor Professor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+DRUIDA,Druida,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DRUIDISA,Druidisa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DUQUE,Duque,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+DUQUESA,Duquesa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ECOLOGISTA,Ecologista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ECONOMISTA,Economista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EDUCADOR,Educador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EDUCADORA,Educadora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ELETRICISTA,Eletricista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EMANCIPADOR,Emancipador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EMBAIXADOR,Embaixador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EMBAIXATRIZ,Embaixatriz,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EMPRESARIO,Empresário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ENFERMEIRA,Enfermeira,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ENFERMEIRO,Enfermeiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ENGENHEIRA,Engenheira,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ENGENHEIRO,Engenheiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ENGENHEIRO AGRONOMO,Engenheiro Agrônomo,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+ENGENHEIRO QUIMICO,Engenheiro Químico,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+ESCOTEIRO,Escoteiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESCRAVA,Escrava,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESCRAVO,Escravo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESCREVENTE,Escrevente,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESCRITOR,Escritor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESCRITORA,Escritora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESCRIVA,Escrivã,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESCRIVAO,Escrivão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESCULTOR,Escultor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESCULTORA,Escultora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESPORTISTA,Esportista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESTIVADOR,Estivador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ESTUDANTE,Estudante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EVANGELICA,Evangélica,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EVANGELICO,Evangélico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EVANGELISTA,Evangelista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EVANGELIZADOR,Evangelizador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EX COMBATENTE,Ex-combatente,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+EXPEDICIONARIO,Expedicionário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EXPEDICIONARIO CABO,Expedicionário Cabo,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+EXPEDICIONARIOS,Expedicionários,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+EX PREFEITO,Ex-prefeito,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+FARMACEUTICA,Farmacêutica,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FARMACEUTICO,Farmacêutico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FEIRANTE,Feirante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FERROVIARIA,Ferroviária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FERROVIARIO,Ferroviário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FILANTROPO,Filantropo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FILHA,Filha,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FILHAS,Filhas,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FILHO,Filho,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FILHOS,Filhos,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FILOSOFO,Filósofo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FISCAL,Fiscal,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FISICO,Físico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FOLCLORISTA,Folclorista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FOTOGRAFA,Fotógrafa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FOTOGRAFO,Fotógrafo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FOTOGRAFO JORNALISTICO,Fotógrafo Jornalístico,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+FRADE,Frade,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FREI,Frei,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FREIRA,Freira,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FREIRE,Freire,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FREI SAO,Frei São,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+FUNCIONARIA,Funcionária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FUNCIONARIA PUBLICA,Funcionária Pública,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+FUNCIONARIO,Funcionário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FUNCIONARIO PUBLICO,Funcionário Público,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+FUNDADOR,Fundador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+FURRIEL,Furriel,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GARCON,Garçon,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GENERAL,General,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GENERAL DE DIVISAO,General de Divisão,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+GENERAL DE EXERCITO,General de Exército,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+GENERALISSIMO,Generalissimo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GEOGRAFO,Geógrafo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GOVERNADOR,Governador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GOVERNADORA,Governadora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GRAFICO,Gráfico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GRAO,Grão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GRAO MESTRE,Grão Mestre,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+GRUMETE,Grumete,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GUARDA,Guarda,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GUARDA CIVIL,Guarda Civil,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+GUARDA MARINHA,Guarda Marinha,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+GUARDA MOR,Guarda Mor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+GUARDA MUNICIPAL,Guarda Municipal,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+GUARDA TERRITORIAL,Guarda Territorial,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+GUERREIRO,Guerreiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+GUIA,Guia,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+HEROINA,Heroína,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+HISTORIADOR,Historiador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+HISTORIADORA,Historiadora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+IMACULADA,Imaculada,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+IMACULADO,Imaculado,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+IMIGRANTE,Imigrante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+IMIGRANTES,Imigrantes,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+IMPERADOR,Imperador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+IMPERADOR DOM,Imperador Dom,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+IMPERATRIZ,Imperatriz,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+IMPERATRIZ DONA,Imperatriz Dona,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+INDIA,Índia,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+INDIO,Índio,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+INDUSTRIAL,Industrial,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+INDUSTRIARIO,Industriário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+INFANTE,Infante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+INFANTE DOM,Infante Dom,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+INSPETOR,Inspetor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+INSPETORA,Inspetora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+INTENDENTE,Intendente,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+INTENDENTE DOUTOR,Intendente Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+INTERVENTOR,Interventor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+INVESTIGADOR,Investigador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+INVESTIGADOR DE POLICIA,Investigador de Polícia,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+IRMA,Irmã,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+IRMAO,Irmão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+IRMAOS,Irmãos,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+IRMAS,Irmãs,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+JANGADEIRO,Jangadeiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+JARDINEIRA,Jardineira,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+JARDINEIRO,Jardineiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+JESUITA,Jesuíta,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+JORNALISTA,Jornalista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+JOVEM,Jovem,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+JUIZ,Juiz,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+JUIZA,Juiza,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+JUIZ DE DIREITO,Juiz de Direito,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+JUIZ DE PAZ,Juiz de Paz,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+JUNIOR,Junior,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+JURISTA,Jurista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+LABORATORISTA,Laboratorista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+LAVRADOR,Lavrador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+LEGIONARIO,Legionário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+LEILOEIRO,Leiloeiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+LIBERTADOR,Libertador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+LIDER COMUNITARIO,Líder Comunitário,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+LIVREIRO,Livreiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+LOCUTOR,Locutor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+LOCUTORA,Locutora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+LORD,Lord,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+LORDE,Lorde,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MADAME,Madame,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MADRE,Madre,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MADRINHA,Madrinha,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MADRINHEIRO,Madrinheiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MAE,Mãe,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MAESTRINA,Maestrina,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MAESTRO,Maestro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MAESTRO REVERENDO,Maestro Reverendo,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+MAGISTRADO,Magistrado,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MAJOR,Major,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MAJOR AVIADOR,Major Aviador,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+MAJOR BRIGADEIRO,Major Brigadeiro,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+MAJOR BRIGADEIRO DO AR,Major Brigadeiro do Ar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+MAJOR DE EXERCITO,Major do Exército,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+MAJOR DOUTOR,Major Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+MAJOR POLICIA MILITAR,Major da Polícia Militar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+MAQUINISTA,Maquinista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MARAJA,Marajá,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MARCENEIRO,Marceneiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MARCHANTE,Marchante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MARECHAL,Marechal,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MARECHAL DO AR,Marechal do Ar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+MARINHEIRO,Marinheiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MARITIMO,Marítimo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MARQUES,Marquês,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MARQUESA,Marquesa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MARUJO,Marujo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MECANICO,Mecânico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MEDICA,Médica,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MEDICO,Médico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MEDICO INDUSTRIAL,Médico Industrial,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+MEDIUM,Médium,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MENINA,Menina,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MENINO,Menino,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MENSAGEIRO,Mensageiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MESTRA,Mestra,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MESTRE,Mestre,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+METALURGICO,Metalúrgico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MILITAR,Militar,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MINISTRA,Ministra,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MINISTRO,Ministro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MISS,Miss,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MISSIONARIA,Missionária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MISSIONARIO,Missionário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MISTER,Mister,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MONGE,Monge,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MONSENHOR,Monsenhor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MONSIEUR,Monsieur,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MOTORISTA,Motorista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MUSICISTA,Musicista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+MUSICO,Músico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+NATURALISTA,Naturalista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+NAVEGADOR,Navegador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+NETA,Neta,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+NETO,Neto,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+NONO,Nono,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+NORA,Nora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+NOSSA,Nossa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+NOSSA SENHORA,Nossa Senhora,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+NOSSA SENHORA IMACULADA,Nossa Senhora Imaculada,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+NOSSO,Nosso,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+NOSSO SENHOR,Nosso Senhor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+NUNCIO,Nuncio,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+OFICIAL,Oficial,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+OFICIAL DE JUSTICA,Oficial de Justiça,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+OPERARIA,Operária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+OPERARIO,Operário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ORADOR,Orador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ORGANISTA,Organista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+OUVIDOR,Ouvidor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PADRE,Padre,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PADRE CONEGO,Padre Cônego,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PADRE DOM,Padre Dom,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PADRES,Padres,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PADRE SANTO,Padre Santo,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PADROEIRO,Padroeiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PAI,Pai,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PAISAGISTA,Paisagista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PAPA,Papa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PAPA SANTO,Papa Santo,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PAPA SAO,Papa São,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PAROCO,Pároco,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PARTEIRA,Parteira,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PARTEIRA MAE,Parteira Mãe,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PASTOR,Pastor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PASTORA,Pastora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PATRIARCA,Patriarca,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PATRULHEIRO,Patrulheiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PEDESTRE,Pedestre,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PEDREIRO,Pedreiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PERITO,Perito,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PESCADOR,Pescador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PESCADORA,Pescadora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PIANISTA,Pianista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PILOTO,Piloto,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PINTOR,Pintor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PINTORA,Pintora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PIO,Pio,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PIONEIRA,Pioneira,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PIONEIRO,Pioneiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+POCEIRO,Poceiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+POETA,Poeta,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+POETISA,Poetisa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+POLICIAL,Policial,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+POLICIAL MILITAR,Policial Militar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PORTUARIO,Portuário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PRACA,Praça,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PRACINHA,Pracinha,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PREFEITA,Prefeita,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PREFEITO,Prefeito,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PREFEITO CORONEL,Prefeito Coronel,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PREFEITO DOUTOR,Prefeito Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRESBITERO,Presbítero,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PRESIDENTA,Presidenta,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PRESIDENTE,Presidente,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PRESIDENTE BARAO,Presidente Barão,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRESIDENTE DOUTOR,Presidente Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRESIDENTE GENERAL,Presidente General,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRESIDENTE MARECHAL,Presidente Marechal,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRIMA,Prima,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PRIMEIRO MINISTRO,Primeiro Ministro,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRIMEIRO SARGENTO,Primeiro Sargento,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRIMEIRO SARGENTO PM,Primeiro Sargento da Polícia Militar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRIMEIRO TENENTE,Primeiro Tenente,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRIMEIRO TENENTE AVIADOR,Primeiro Tenente Aviador,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRIMO,Primo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PRINCESA,Princesa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PRINCESA DONA,Princesa Dona,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRINCIPE,Príncipe,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PRINCIPE DOM,Príncipe Dom,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PRIOR,Prior,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PROCURADOR,Procurador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PROCURADORA,Procuradora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PROFESSOR,Professor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PROFESSORA,Professora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PROFESSORA DONA,Professora Dona,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PROFESSORA DOUTORA,Professora Doutora,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PROFESSOR DOUTOR,Professor Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PROFESSOR ENGENHEIRO,Professor Engenheiro,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PROFESSOR IRMAO,Professor Irmão,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PROFESSOR PADRE,Professor Padre,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+PROFETA,Profeta,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PROFETISA,Profetisa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PROMOTOR,Promotor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PROMOTORA,Promotora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PROVEDOR,Provedor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PSICOLOGA,Psicóloga,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+PUBLICITARIO,Publicitário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+QUIMICA,Química,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+QUIMICO,Químico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+RABI,Rabi,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+RABINO,Rabino,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+RADIALISTA,Radialista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+RADIOTELEGRAFISTA,Radiotelegrafista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+RAINHA,Rainha,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+RAJA,Raja,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+REGENTE,Regente,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+REI,Rei,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+REITOR,Reitor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+REITORA,Reitora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+REMADOR,Remador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+REPORTER,Repórter,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+REVERENDISSIMO,Reverendíssimo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+REVERENDO,Reverendo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+REVERENDO DOUTOR,Reverendo Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+REVERENDO PROFESSOR,Reverendo Professor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SACERDOTE,Sacerdote,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SACERDOTISA,Sacerdotisa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SACRISTAO,Sacristão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SAGRADA,Sagrada,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SAGRADO,Sagrado,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SAINT,Saint,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SAN,San,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SANFONEIRO,Sanfoneiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SANTA,Santa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SANTA MADRE,Santa Madre,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SANTISSIMA,Santíssima,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SANTO,Santo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SANTOS,Santos,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SAO,São,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SAPATEIRO,Sapateiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SARGENTO,Sargento,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SARGENTO AVIADOR,Sargento Aviador,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SARGENTO DA AERONAUTICA,Sargento da Aeronáutica,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SARGENTO EXPEDICIONARIO,Sargento Expedicionário,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SARGENTO MOR,Sargento Mor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SARGENTO POLICIA MILITAR,Sargento da Polícia Militar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SECRETARIA,Secretária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SECRETARIO,Secretário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SEGUNDO SARGENTO,Segundo Sargento,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SEGUNDO TENENTE,Segundo Tenente,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SEGUNDO TENENTE AVIADOR,Segundo Tenente Aviador,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SEMINARISTA,Seminarista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SENADOR,Senador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SENADORA,Senadora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SENHOR,Senhor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SENHORA,Senhora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SENHORIA,Senhoria,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SENHORINHA,Senhorinha,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SENHORITA,Senhorita,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SERESTEIRO,Seresteiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SERINGUEIRO,Seringueiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SERRALHEIRO,Serralheiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SERTANISTA,Sertanista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SERVENTUARIO,Serventuário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SERVIDOR,Servidor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SERVIDOR PUBLICO MUNICIPAL,Servidor Público Municipal,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SEU,Seu,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SINDICALISTA,Sindicalista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SINHA,Sinhá,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SINHO,Sinhô,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SIR,Sir,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SOBRINHA,Sobrinha,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SOBRINHO,Sobrinho,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SOCIOLOGA,Socióloga,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SOCIOLOGO,Sociólogo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SOGRO,Sogro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SOLDADO,Soldado,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SOLDADO BOMBEIRO,Soldado Bombeiro,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SOLDADO CONSTITUCIONALISTA,Soldado Constitucionalista,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SOLDADO EXPEDICIONARIO,Soldado Expedicionário,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SOLDADO POLICIA MILITAR,Soldado da Polícia Militar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+SOROR,Soror,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SUBOFICIAL,Suboficial,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SUBTENENTE,Subtenente,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SULTANA,Sultana,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SULTAO,Sultão,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+SUPERVISOR,Supervisor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TABELIA,Tabeliã,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TABELIAO,Tabelião,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TABELIOA,Tabelioa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TAIFEIRO,Taifeiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TAXISTA,Taxista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TEATROLOGO,Teatrólogo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TECNICO,Técnico,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TECNICO AGRICOLA,Técnico Agrícola,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+TELEGRAFISTA,Telegrafista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TENENTE,Tenente,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TENENTE AVIADOR,Tenente Aviador,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+TENENTE BRIGADEIRO,Tenente Brigadeiro,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+TENENTE CORONEL,Tenente Coronel,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+TENENTE CORONEL AVIADOR,Tenente Coronel Aviador,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+TENENTE GENERAL,Tenente General,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+TENENTE POLICIA MILITAR,Tenente da Polícia Militar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+TENISTA,Tenista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TENOR,Tenor,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TERCEIRO SARGENTO,Terceiro Sargento,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+TERCEIRO SARGENTO PM,Terceiro Sargento da Polícia Militar,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+TIA,Tia,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TIO,Tio,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TIPOGRAFO,Tipógrafo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TITIO,Titio,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TOPOGRAFO,Topógrafo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TRABALHADOR,Trabalhador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TRADICIONALISTA,Tradicionalista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+TROVADOR,Trovador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+UNIVERSITARIA,Universitária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+UNIVERSITARIO,Universitário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VAQUEIRO,Vaqueiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VELHA,Velha,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VELHO,Velho,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VENERAVEL,Venerável,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VEREADOR,Vereador,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VEREADORA,Vereadora,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VEREADOR DOUTOR,Vereador Doutor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+VEREADOR PROFESSOR,Vereador Professor,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+VETERANO,Veterano,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VETERINARIO,Veterinário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VICE,Vice,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VICE ALMIRANTE,Vice-Almirante,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+VICE GOVERNADOR,Vice-Governador,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+VICENTINO,Vicentino,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VICE PREFEITO,Vice-Prefeito,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+VICE PRESIDENTE,Vice-Presidente,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+VICE REI,Vice-Rei,,,,,NOM_TITULO_SEGLOGR,expression,santamariense
+VIGARIO,Vigário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VIGIA,Vigia,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VIGILANTE,Vigilante,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VIOLEIRO,Violeiro,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VIOLINISTA,Violinista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VIOLONISTA,Violonista,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VIRGEM,Virgem,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VISCONDE,Visconde,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VISCONDESSA,Viscondessa,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VIUVA,Viúva,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VO,Vo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VOLUNTARIA,Voluntária,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VOLUNTARIO,Voluntário,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VOLUNTARIOS,Voluntários,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+VOVO,Vovo,,,,,NOM_TITULO_SEGLOGR,word,santamariense
+ALA,Ala,,,,,NOM_COMP_ELEM1,word,santamariense
+ALAMEDA INTERNA,Alameda Interna,,,,,NOM_COMP_ELEM1,expression,santamariense
+ANDAR,Andar,,,,,NOM_COMP_ELEM1,word,santamariense
+ANEXO,Anexo,,,,,NOM_COMP_ELEM1,word,santamariense
+APARTAMENTO,Apartamento,,,,,NOM_COMP_ELEM1,word,santamariense
+ARMAZEM,Armazém,,,,,NOM_COMP_ELEM1,word,santamariense
+AVENIDA INTERNA,Avenida Interna,,,,,NOM_COMP_ELEM1,expression,santamariense
+BANCA,Banca,,,,,NOM_COMP_ELEM1,word,santamariense
+BARRACA,Barraca,,,,,NOM_COMP_ELEM1,word,santamariense
+BARRACAO,Barracão,,,,,NOM_COMP_ELEM1,word,santamariense
+BLOCO,Bloco,,,,,NOM_COMP_ELEM1,word,santamariense
+BOX,Box,,,,,NOM_COMP_ELEM1,word,santamariense
+CABINE,Cabine,,,,,NOM_COMP_ELEM1,word,santamariense
+CAIS,Cais,,,,,NOM_COMP_ELEM1,word,santamariense
+CASA,Casa,,,,,NOM_COMP_ELEM1,word,santamariense
+CHACARA,Chácara,,,,,NOM_COMP_ELEM1,word,santamariense
+CHALE,Chalé,,,,,NOM_COMP_ELEM1,word,santamariense
+COBERTURA,Cobertura,,,,,NOM_COMP_ELEM1,word,santamariense
+COMODO,Cômodo,,,,,NOM_COMP_ELEM1,word,santamariense
+CONDOMINIO,Condomínio,,,,,NOM_COMP_ELEM1,word,santamariense
+CONJUNTO,Conjunto,,,,,NOM_COMP_ELEM1,word,santamariense
+DEPENDENCIA,Dependência,,,,,NOM_COMP_ELEM1,word,santamariense
+DEPOSITO,Depósito,,,,,NOM_COMP_ELEM1,word,santamariense
+EDIFICIO,Edifício,,,,,NOM_COMP_ELEM1,word,santamariense
+ENTRADA,Entrada,,,,,NOM_COMP_ELEM1,word,santamariense
+ESTANCIA,Estância,,,,,NOM_COMP_ELEM1,word,santamariense
+FAZENDA,Fazenda,,,,,NOM_COMP_ELEM1,word,santamariense
+FRENTE,Frente,,,,,NOM_COMP_ELEM1,word,santamariense
+FUNDOS,Fundos,,,,,NOM_COMP_ELEM1,word,santamariense
+GALERIA,Galeria,,,,,NOM_COMP_ELEM1,word,santamariense
+GARAGEM,Garagem,,,,,NOM_COMP_ELEM1,word,santamariense
+GLEBA,Gleba,,,,,NOM_COMP_ELEM1,word,santamariense
+GRANJA,Granja,,,,,NOM_COMP_ELEM1,word,santamariense
+GRUPO,Grupo,,,,,NOM_COMP_ELEM1,word,santamariense
+GUICHE,Guichê,,,,,NOM_COMP_ELEM1,word,santamariense
+HABITACAO,Habitação,,,,,NOM_COMP_ELEM1,word,santamariense
+HANGAR,Hangar,,,,,NOM_COMP_ELEM1,word,santamariense
+LADO,Lado,,,,,NOM_COMP_ELEM1,word,santamariense
+LAJE,Laje,,,,,NOM_COMP_ELEM1,word,santamariense
+LOJA,Loja,,,,,NOM_COMP_ELEM1,word,santamariense
+LOTE,Lote,,,,,NOM_COMP_ELEM1,word,santamariense
+MANSAO,Mansão,,,,,NOM_COMP_ELEM1,word,santamariense
+MODULO,Módulo,,,,,NOM_COMP_ELEM1,word,santamariense
+OUTROS,Outros,,,,,NOM_COMP_ELEM1,word,santamariense
+PALAFITA,Palafita,,,,,NOM_COMP_ELEM1,word,santamariense
+PAVILHAO,Pavilhão,,,,,NOM_COMP_ELEM1,word,santamariense
+PAVIMENTO,Pavimento,,,,,NOM_COMP_ELEM1,word,santamariense
+PECA,Peça,,,,,NOM_COMP_ELEM1,word,santamariense
+PORAO,Porão,,,,,NOM_COMP_ELEM1,word,santamariense
+PORTA,Porta,,,,,NOM_COMP_ELEM1,word,santamariense
+PORTAO,Portão,,,,,NOM_COMP_ELEM1,word,santamariense
+PORTARIA,Portaria,,,,,NOM_COMP_ELEM1,word,santamariense
+PREDIO,Prédio,,,,,NOM_COMP_ELEM1,word,santamariense
+QUADRA,Quadra,,,,,NOM_COMP_ELEM1,word,santamariense
+QUARTO,Quarto,,,,,NOM_COMP_ELEM1,word,santamariense
+QUINTA,Quinta,,,,,NOM_COMP_ELEM1,word,santamariense
+QUITINETE,Quitinete,,,,,NOM_COMP_ELEM1,word,santamariense
+RESIDENCIAL,Residencial,,,,,NOM_COMP_ELEM1,word,santamariense
+RUA INTERNA,Rua Interna,,,,,NOM_COMP_ELEM1,expression,santamariense
+SALA,Sala,,,,,NOM_COMP_ELEM1,word,santamariense
+SALAO,Salão,,,,,NOM_COMP_ELEM1,word,santamariense
+SEDE,Sede,,,,,NOM_COMP_ELEM1,word,santamariense
+SITIO,Sítio,,,,,NOM_COMP_ELEM1,word,santamariense
+SOBRADO,Sobrado,,,,,NOM_COMP_ELEM1,word,santamariense
+SOBRELOJA,Sobreloja,,,,,NOM_COMP_ELEM1,word,santamariense
+SUBSOLO,Subsolo,,,,,NOM_COMP_ELEM1,word,santamariense
+SUITE,Suíte,,,,,NOM_COMP_ELEM1,word,santamariense
+TERREO,Térreo,,,,,NOM_COMP_ELEM1,word,santamariense
+TORRE,Torre,,,,,NOM_COMP_ELEM1,word,santamariense
+TRAVESSA INTERNA,Travessa Interna,,,,,NOM_COMP_ELEM1,expression,santamariense
+VILA,Vila,,,,,NOM_COMP_ELEM1,word,santamariense
+ALA,Ala,,,,,NOM_COMP_ELEM2,word,santamariense
+ALAMEDA INTERNA,Alameda Interna,,,,,NOM_COMP_ELEM2,expression,santamariense
+ANDAR,Andar,,,,,NOM_COMP_ELEM2,word,santamariense
+ANEXO,Anexo,,,,,NOM_COMP_ELEM2,word,santamariense
+APARTAMENTO,Apartamento,,,,,NOM_COMP_ELEM2,word,santamariense
+ARMAZEM,Armazém,,,,,NOM_COMP_ELEM2,word,santamariense
+AVENIDA INTERNA,Avenida Interna,,,,,NOM_COMP_ELEM2,expression,santamariense
+BANCA,Banca,,,,,NOM_COMP_ELEM2,word,santamariense
+BARRACA,Barraca,,,,,NOM_COMP_ELEM2,word,santamariense
+BARRACAO,Barracão,,,,,NOM_COMP_ELEM2,word,santamariense
+BLOCO,Bloco,,,,,NOM_COMP_ELEM2,word,santamariense
+BOX,Box,,,,,NOM_COMP_ELEM2,word,santamariense
+CABINE,Cabine,,,,,NOM_COMP_ELEM2,word,santamariense
+CAIS,Cais,,,,,NOM_COMP_ELEM2,word,santamariense
+CASA,Casa,,,,,NOM_COMP_ELEM2,word,santamariense
+CHACARA,Chácara,,,,,NOM_COMP_ELEM2,word,santamariense
+CHALE,Chalé,,,,,NOM_COMP_ELEM2,word,santamariense
+COBERTURA,Cobertura,,,,,NOM_COMP_ELEM2,word,santamariense
+COMODO,Cômodo,,,,,NOM_COMP_ELEM2,word,santamariense
+CONDOMINIO,Condomínio,,,,,NOM_COMP_ELEM2,word,santamariense
+CONJUNTO,Conjunto,,,,,NOM_COMP_ELEM2,word,santamariense
+DEPENDENCIA,Dependência,,,,,NOM_COMP_ELEM2,word,santamariense
+DEPOSITO,Depósito,,,,,NOM_COMP_ELEM2,word,santamariense
+EDIFICIO,Edifício,,,,,NOM_COMP_ELEM2,word,santamariense
+ENTRADA,Entrada,,,,,NOM_COMP_ELEM2,word,santamariense
+ESTANCIA,Estância,,,,,NOM_COMP_ELEM2,word,santamariense
+FAZENDA,Fazenda,,,,,NOM_COMP_ELEM2,word,santamariense
+FRENTE,Frente,,,,,NOM_COMP_ELEM2,word,santamariense
+FUNDOS,Fundos,,,,,NOM_COMP_ELEM2,word,santamariense
+GALERIA,Galeria,,,,,NOM_COMP_ELEM2,word,santamariense
+GARAGEM,Garagem,,,,,NOM_COMP_ELEM2,word,santamariense
+GLEBA,Gleba,,,,,NOM_COMP_ELEM2,word,santamariense
+GRANJA,Granja,,,,,NOM_COMP_ELEM2,word,santamariense
+GRUPO,Grupo,,,,,NOM_COMP_ELEM2,word,santamariense
+GUICHE,Guichê,,,,,NOM_COMP_ELEM2,word,santamariense
+HABITACAO,Habitação,,,,,NOM_COMP_ELEM2,word,santamariense
+HANGAR,Hangar,,,,,NOM_COMP_ELEM2,word,santamariense
+LADO,Lado,,,,,NOM_COMP_ELEM2,word,santamariense
+LAJE,Laje,,,,,NOM_COMP_ELEM2,word,santamariense
+LOJA,Loja,,,,,NOM_COMP_ELEM2,word,santamariense
+LOTE,Lote,,,,,NOM_COMP_ELEM2,word,santamariense
+MANSAO,Mansão,,,,,NOM_COMP_ELEM2,word,santamariense
+MODULO,Módulo,,,,,NOM_COMP_ELEM2,word,santamariense
+OUTROS,Outros,,,,,NOM_COMP_ELEM2,word,santamariense
+PALAFITA,Palafita,,,,,NOM_COMP_ELEM2,word,santamariense
+PAVILHAO,Pavilhão,,,,,NOM_COMP_ELEM2,word,santamariense
+PAVIMENTO,Pavimento,,,,,NOM_COMP_ELEM2,word,santamariense
+PECA,Peça,,,,,NOM_COMP_ELEM2,word,santamariense
+PORAO,Porão,,,,,NOM_COMP_ELEM2,word,santamariense
+PORTA,Porta,,,,,NOM_COMP_ELEM2,word,santamariense
+PORTAO,Portão,,,,,NOM_COMP_ELEM2,word,santamariense
+PREDIO,Prédio,,,,,NOM_COMP_ELEM2,word,santamariense
+QUADRA,Quadra,,,,,NOM_COMP_ELEM2,word,santamariense
+QUARTO,Quarto,,,,,NOM_COMP_ELEM2,word,santamariense
+QUINTA,Quinta,,,,,NOM_COMP_ELEM2,word,santamariense
+QUITINETE,Quitinete,,,,,NOM_COMP_ELEM2,word,santamariense
+RESIDENCIAL,Residencial,,,,,NOM_COMP_ELEM2,word,santamariense
+RUA INTERNA,Rua Interna,,,,,NOM_COMP_ELEM2,expression,santamariense
+SALA,Sala,,,,,NOM_COMP_ELEM2,word,santamariense
+SALAO,Salão,,,,,NOM_COMP_ELEM2,word,santamariense
+SEDE,Sede,,,,,NOM_COMP_ELEM2,word,santamariense
+SITIO,Sítio,,,,,NOM_COMP_ELEM2,word,santamariense
+SOBRADO,Sobrado,,,,,NOM_COMP_ELEM2,word,santamariense
+SOBRELOJA,Sobreloja,,,,,NOM_COMP_ELEM2,word,santamariense
+SUBSOLO,Subsolo,,,,,NOM_COMP_ELEM2,word,santamariense
+SUITE,Suíte,,,,,NOM_COMP_ELEM2,word,santamariense
+TERREO,Térreo,,,,,NOM_COMP_ELEM2,word,santamariense
+TORRE,Torre,,,,,NOM_COMP_ELEM2,word,santamariense
+TRAVESSA INTERNA,Travessa Interna,,,,,NOM_COMP_ELEM2,expression,santamariense
+VILA,Vila,,,,,NOM_COMP_ELEM2,word,santamariense
+ALA,Ala,,,,,NOM_COMP_ELEM3,word,santamariense
+ALAMEDA INTERNA,Alameda Interna,,,,,NOM_COMP_ELEM3,expression,santamariense
+ANDAR,Andar,,,,,NOM_COMP_ELEM3,word,santamariense
+ANEXO,Anexo,,,,,NOM_COMP_ELEM3,word,santamariense
+APARTAMENTO,Apartamento,,,,,NOM_COMP_ELEM3,word,santamariense
+ARMAZEM,Armazém,,,,,NOM_COMP_ELEM3,word,santamariense
+AVENIDA INTERNA,Avenida Interna,,,,,NOM_COMP_ELEM3,expression,santamariense
+BANCA,Banca,,,,,NOM_COMP_ELEM3,word,santamariense
+BARRACA,Barraca,,,,,NOM_COMP_ELEM3,word,santamariense
+BARRACAO,Barracão,,,,,NOM_COMP_ELEM3,word,santamariense
+BLOCO,Bloco,,,,,NOM_COMP_ELEM3,word,santamariense
+BOX,Box,,,,,NOM_COMP_ELEM3,word,santamariense
+CABINE,Cabine,,,,,NOM_COMP_ELEM3,word,santamariense
+CAIS,Cais,,,,,NOM_COMP_ELEM3,word,santamariense
+CASA,Casa,,,,,NOM_COMP_ELEM3,word,santamariense
+CHACARA,Chácara,,,,,NOM_COMP_ELEM3,word,santamariense
+CHALE,Chalé,,,,,NOM_COMP_ELEM3,word,santamariense
+COBERTURA,Cobertura,,,,,NOM_COMP_ELEM3,word,santamariense
+COMODO,Cômodo,,,,,NOM_COMP_ELEM3,word,santamariense
+CONDOMINIO,Condomínio,,,,,NOM_COMP_ELEM3,word,santamariense
+CONJUNTO,Conjunto,,,,,NOM_COMP_ELEM3,word,santamariense
+DEPENDENCIA,Dependência,,,,,NOM_COMP_ELEM3,word,santamariense
+DEPOSITO,Depósito,,,,,NOM_COMP_ELEM3,word,santamariense
+EDIFICIO,Edifício,,,,,NOM_COMP_ELEM3,word,santamariense
+ENTRADA,Entrada,,,,,NOM_COMP_ELEM3,word,santamariense
+ESTANCIA,Estância,,,,,NOM_COMP_ELEM3,word,santamariense
+FAZENDA,Fazenda,,,,,NOM_COMP_ELEM3,word,santamariense
+FRENTE,Frente,,,,,NOM_COMP_ELEM3,word,santamariense
+FUNDOS,Fundos,,,,,NOM_COMP_ELEM3,word,santamariense
+GALERIA,Galeria,,,,,NOM_COMP_ELEM3,word,santamariense
+GARAGEM,Garagem,,,,,NOM_COMP_ELEM3,word,santamariense
+GLEBA,Gleba,,,,,NOM_COMP_ELEM3,word,santamariense
+GRANJA,Granja,,,,,NOM_COMP_ELEM3,word,santamariense
+GRUPO,Grupo,,,,,NOM_COMP_ELEM3,word,santamariense
+GUICHE,Guichê,,,,,NOM_COMP_ELEM3,word,santamariense
+HABITACAO,Habitação,,,,,NOM_COMP_ELEM3,word,santamariense
+HANGAR,Hangar,,,,,NOM_COMP_ELEM3,word,santamariense
+LADO,Lado,,,,,NOM_COMP_ELEM3,word,santamariense
+LAJE,Laje,,,,,NOM_COMP_ELEM3,word,santamariense
+LOJA,Loja,,,,,NOM_COMP_ELEM3,word,santamariense
+LOTE,Lote,,,,,NOM_COMP_ELEM3,word,santamariense
+MANSAO,Mansão,,,,,NOM_COMP_ELEM3,word,santamariense
+MODULO,Módulo,,,,,NOM_COMP_ELEM3,word,santamariense
+OUTROS,Outros,,,,,NOM_COMP_ELEM3,word,santamariense
+PAVILHAO,Pavilhão,,,,,NOM_COMP_ELEM3,word,santamariense
+PAVIMENTO,Pavimento,,,,,NOM_COMP_ELEM3,word,santamariense
+PECA,Peça,,,,,NOM_COMP_ELEM3,word,santamariense
+PORAO,Porão,,,,,NOM_COMP_ELEM3,word,santamariense
+PORTA,Porta,,,,,NOM_COMP_ELEM3,word,santamariense
+PORTAO,Portão,,,,,NOM_COMP_ELEM3,word,santamariense
+PREDIO,Prédio,,,,,NOM_COMP_ELEM3,word,santamariense
+QUADRA,Quadra,,,,,NOM_COMP_ELEM3,word,santamariense
+QUARTO,Quarto,,,,,NOM_COMP_ELEM3,word,santamariense
+QUINTA,Quinta,,,,,NOM_COMP_ELEM3,word,santamariense
+QUITINETE,Quitinete,,,,,NOM_COMP_ELEM3,word,santamariense
+RESIDENCIAL,Residencial,,,,,NOM_COMP_ELEM3,word,santamariense
+RUA INTERNA,Rua Interna,,,,,NOM_COMP_ELEM3,expression,santamariense
+SALA,Sala,,,,,NOM_COMP_ELEM3,word,santamariense
+SALAO,Salão,,,,,NOM_COMP_ELEM3,word,santamariense
+SEDE,Sede,,,,,NOM_COMP_ELEM3,word,santamariense
+SITIO,Sítio,,,,,NOM_COMP_ELEM3,word,santamariense
+SOBRADO,Sobrado,,,,,NOM_COMP_ELEM3,word,santamariense
+SOBRELOJA,Sobreloja,,,,,NOM_COMP_ELEM3,word,santamariense
+SUBSOLO,Subsolo,,,,,NOM_COMP_ELEM3,word,santamariense
+SUITE,Suíte,,,,,NOM_COMP_ELEM3,word,santamariense
+TERREO,Térreo,,,,,NOM_COMP_ELEM3,word,santamariense
+TORRE,Torre,,,,,NOM_COMP_ELEM3,word,santamariense
+TRAVESSA INTERNA,Travessa Interna,,,,,NOM_COMP_ELEM3,expression,santamariense
+VILA,Vila,,,,,NOM_COMP_ELEM3,word,santamariense
+ALA,Ala,,,,,NOM_COMP_ELEM4,word,santamariense
+ALAMEDA INTERNA,Alameda Interna,,,,,NOM_COMP_ELEM4,expression,santamariense
+ANDAR,Andar,,,,,NOM_COMP_ELEM4,word,santamariense
+ANEXO,Anexo,,,,,NOM_COMP_ELEM4,word,santamariense
+APARTAMENTO,Apartamento,,,,,NOM_COMP_ELEM4,word,santamariense
+ARMAZEM,Armazém,,,,,NOM_COMP_ELEM4,word,santamariense
+AVENIDA INTERNA,Avenida Interna,,,,,NOM_COMP_ELEM4,expression,santamariense
+BANCA,Banca,,,,,NOM_COMP_ELEM4,word,santamariense
+BARRACA,Barraca,,,,,NOM_COMP_ELEM4,word,santamariense
+BARRACAO,Barracão,,,,,NOM_COMP_ELEM4,word,santamariense
+BLOCO,Bloco,,,,,NOM_COMP_ELEM4,word,santamariense
+BOX,Box,,,,,NOM_COMP_ELEM4,word,santamariense
+CABINE,Cabine,,,,,NOM_COMP_ELEM4,word,santamariense
+CAIS,Cais,,,,,NOM_COMP_ELEM4,word,santamariense
+CASA,Casa,,,,,NOM_COMP_ELEM4,word,santamariense
+CHACARA,Chácara,,,,,NOM_COMP_ELEM4,word,santamariense
+CHALE,Chalé,,,,,NOM_COMP_ELEM4,word,santamariense
+COBERTURA,Cobertura,,,,,NOM_COMP_ELEM4,word,santamariense
+COMODO,Cômodo,,,,,NOM_COMP_ELEM4,word,santamariense
+CONJUNTO,Conjunto,,,,,NOM_COMP_ELEM4,word,santamariense
+DEPENDENCIA,Dependência,,,,,NOM_COMP_ELEM4,word,santamariense
+DEPOSITO,Depósito,,,,,NOM_COMP_ELEM4,word,santamariense
+EDIFICIO,Edifício,,,,,NOM_COMP_ELEM4,word,santamariense
+ENTRADA,Entrada,,,,,NOM_COMP_ELEM4,word,santamariense
+ESTANCIA,Estância,,,,,NOM_COMP_ELEM4,word,santamariense
+FAZENDA,Fazenda,,,,,NOM_COMP_ELEM4,word,santamariense
+FRENTE,Frente,,,,,NOM_COMP_ELEM4,word,santamariense
+FUNDOS,Fundos,,,,,NOM_COMP_ELEM4,word,santamariense
+GALERIA,Galeria,,,,,NOM_COMP_ELEM4,word,santamariense
+GARAGEM,Garagem,,,,,NOM_COMP_ELEM4,word,santamariense
+GLEBA,Gleba,,,,,NOM_COMP_ELEM4,word,santamariense
+GRANJA,Granja,,,,,NOM_COMP_ELEM4,word,santamariense
+GRUPO,Grupo,,,,,NOM_COMP_ELEM4,word,santamariense
+GUICHE,Guichê,,,,,NOM_COMP_ELEM4,word,santamariense
+HABITACAO,Habitação,,,,,NOM_COMP_ELEM4,word,santamariense
+HANGAR,Hangar,,,,,NOM_COMP_ELEM4,word,santamariense
+LADO,Lado,,,,,NOM_COMP_ELEM4,word,santamariense
+LAJE,Laje,,,,,NOM_COMP_ELEM4,word,santamariense
+LOJA,Loja,,,,,NOM_COMP_ELEM4,word,santamariense
+LOTE,Lote,,,,,NOM_COMP_ELEM4,word,santamariense
+MANSAO,Mansão,,,,,NOM_COMP_ELEM4,word,santamariense
+MODULO,Módulo,,,,,NOM_COMP_ELEM4,word,santamariense
+OUTROS,Outros,,,,,NOM_COMP_ELEM4,word,santamariense
+PAVILHAO,Pavilhão,,,,,NOM_COMP_ELEM4,word,santamariense
+PAVIMENTO,Pavimento,,,,,NOM_COMP_ELEM4,word,santamariense
+PECA,Peça,,,,,NOM_COMP_ELEM4,word,santamariense
+PORAO,Porão,,,,,NOM_COMP_ELEM4,word,santamariense
+PORTA,Porta,,,,,NOM_COMP_ELEM4,word,santamariense
+PORTAO,Portão,,,,,NOM_COMP_ELEM4,word,santamariense
+PREDIO,Prédio,,,,,NOM_COMP_ELEM4,word,santamariense
+QUADRA,Quadra,,,,,NOM_COMP_ELEM4,word,santamariense
+QUARTO,Quarto,,,,,NOM_COMP_ELEM4,word,santamariense
+QUINTA,Quinta,,,,,NOM_COMP_ELEM4,word,santamariense
+QUITINETE,Quitinete,,,,,NOM_COMP_ELEM4,word,santamariense
+RUA INTERNA,Rua Interna,,,,,NOM_COMP_ELEM4,expression,santamariense
+SALA,Sala,,,,,NOM_COMP_ELEM4,word,santamariense
+SALAO,Salão,,,,,NOM_COMP_ELEM4,word,santamariense
+SEDE,Sede,,,,,NOM_COMP_ELEM4,word,santamariense
+SITIO,Sítio,,,,,NOM_COMP_ELEM4,word,santamariense
+SOBRADO,Sobrado,,,,,NOM_COMP_ELEM4,word,santamariense
+SOBRELOJA,Sobreloja,,,,,NOM_COMP_ELEM4,word,santamariense
+SUBSOLO,Subsolo,,,,,NOM_COMP_ELEM4,word,santamariense
+SUITE,Suíte,,,,,NOM_COMP_ELEM4,word,santamariense
+TERREO,Térreo,,,,,NOM_COMP_ELEM4,word,santamariense
+TORRE,Torre,,,,,NOM_COMP_ELEM4,word,santamariense
+TRAVESSA INTERNA,Travessa Interna,,,,,NOM_COMP_ELEM4,expression,santamariense
+VILA,Vila,,,,,NOM_COMP_ELEM4,word,santamariense
+ALA,Ala,,,,,NOM_COMP_ELEM5,word,santamariense
+ALAMEDA INTERNA,Alameda Interna,,,,,NOM_COMP_ELEM5,expression,santamariense
+ANDAR,Andar,,,,,NOM_COMP_ELEM5,word,santamariense
+ANEXO,Anexo,,,,,NOM_COMP_ELEM5,word,santamariense
+APARTAMENTO,Apartamento,,,,,NOM_COMP_ELEM5,word,santamariense
+ARMAZEM,Armazém,,,,,NOM_COMP_ELEM5,word,santamariense
+AVENIDA INTERNA,Avenida Interna,,,,,NOM_COMP_ELEM5,expression,santamariense
+BANCA,Banca,,,,,NOM_COMP_ELEM5,word,santamariense
+BARRACA,Barraca,,,,,NOM_COMP_ELEM5,word,santamariense
+BARRACAO,Barracão,,,,,NOM_COMP_ELEM5,word,santamariense
+BLOCO,Bloco,,,,,NOM_COMP_ELEM5,word,santamariense
+BOX,Box,,,,,NOM_COMP_ELEM5,word,santamariense
+CABINE,Cabine,,,,,NOM_COMP_ELEM5,word,santamariense
+CAIS,Cais,,,,,NOM_COMP_ELEM5,word,santamariense
+CASA,Casa,,,,,NOM_COMP_ELEM5,word,santamariense
+CHACARA,Chácara,,,,,NOM_COMP_ELEM5,word,santamariense
+CHALE,Chalé,,,,,NOM_COMP_ELEM5,word,santamariense
+COBERTURA,Cobertura,,,,,NOM_COMP_ELEM5,word,santamariense
+COMODO,Cômodo,,,,,NOM_COMP_ELEM5,word,santamariense
+CONJUNTO,Conjunto,,,,,NOM_COMP_ELEM5,word,santamariense
+DEPENDENCIA,Dependência,,,,,NOM_COMP_ELEM5,word,santamariense
+DEPOSITO,Depósito,,,,,NOM_COMP_ELEM5,word,santamariense
+EDIFICIO,Edifício,,,,,NOM_COMP_ELEM5,word,santamariense
+ENTRADA,Entrada,,,,,NOM_COMP_ELEM5,word,santamariense
+FAZENDA,Fazenda,,,,,NOM_COMP_ELEM5,word,santamariense
+FRENTE,Frente,,,,,NOM_COMP_ELEM5,word,santamariense
+FUNDOS,Fundos,,,,,NOM_COMP_ELEM5,word,santamariense
+GALERIA,Galeria,,,,,NOM_COMP_ELEM5,word,santamariense
+GARAGEM,Garagem,,,,,NOM_COMP_ELEM5,word,santamariense
+GRANJA,Granja,,,,,NOM_COMP_ELEM5,word,santamariense
+GRUPO,Grupo,,,,,NOM_COMP_ELEM5,word,santamariense
+HABITACAO,Habitação,,,,,NOM_COMP_ELEM5,word,santamariense
+HANGAR,Hangar,,,,,NOM_COMP_ELEM5,word,santamariense
+LADO,Lado,,,,,NOM_COMP_ELEM5,word,santamariense
+LAJE,Laje,,,,,NOM_COMP_ELEM5,word,santamariense
+LOJA,Loja,,,,,NOM_COMP_ELEM5,word,santamariense
+LOTE,Lote,,,,,NOM_COMP_ELEM5,word,santamariense
+MODULO,Módulo,,,,,NOM_COMP_ELEM5,word,santamariense
+OUTROS,Outros,,,,,NOM_COMP_ELEM5,word,santamariense
+PAVIMENTO,Pavimento,,,,,NOM_COMP_ELEM5,word,santamariense
+PECA,Peça,,,,,NOM_COMP_ELEM5,word,santamariense
+PORAO,Porão,,,,,NOM_COMP_ELEM5,word,santamariense
+PORTA,Porta,,,,,NOM_COMP_ELEM5,word,santamariense
+PORTAO,Portão,,,,,NOM_COMP_ELEM5,word,santamariense
+PREDIO,Prédio,,,,,NOM_COMP_ELEM5,word,santamariense
+QUADRA,Quadra,,,,,NOM_COMP_ELEM5,word,santamariense
+QUARTO,Quarto,,,,,NOM_COMP_ELEM5,word,santamariense
+QUINTA,Quinta,,,,,NOM_COMP_ELEM5,word,santamariense
+QUITINETE,Quitinete,,,,,NOM_COMP_ELEM5,word,santamariense
+RUA INTERNA,Rua Interna,,,,,NOM_COMP_ELEM5,expression,santamariense
+SALA,Sala,,,,,NOM_COMP_ELEM5,word,santamariense
+SALAO,Salão,,,,,NOM_COMP_ELEM5,word,santamariense
+SEDE,Sede,,,,,NOM_COMP_ELEM5,word,santamariense
+SITIO,Sítio,,,,,NOM_COMP_ELEM5,word,santamariense
+SOBRADO,Sobrado,,,,,NOM_COMP_ELEM5,word,santamariense
+SOBRELOJA,Sobreloja,,,,,NOM_COMP_ELEM5,word,santamariense
+SUBSOLO,Subsolo,,,,,NOM_COMP_ELEM5,word,santamariense
+SUITE,Suíte,,,,,NOM_COMP_ELEM5,word,santamariense
+TERREO,Térreo,,,,,NOM_COMP_ELEM5,word,santamariense
+TORRE,Torre,,,,,NOM_COMP_ELEM5,word,santamariense
+TRAVESSA INTERNA,Travessa Interna,,,,,NOM_COMP_ELEM5,expression,santamariense

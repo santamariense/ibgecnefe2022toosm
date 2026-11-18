@@ -1,0 +1,349 @@
+replace_from,replace_to,replace_to_alt,occurrences_on_osm,occurrences_on_cnefe,restrict_to_area,source
+Acamp,Acampamento,,,,[5300108],Comunidade OSM
+Acsu,Área de Controle e Segurança Urbana,,,,[5300108],Comunidade OSM
+Ade,ADE,Área de Desenvolvimento Econômico,,,[5300108],Comunidade OSM
+Ae,AE,Área Especial,,,[5300108],Comunidade OSM
+Aeb,AeB,Aeroporto de Brasília,,,[5300108],Comunidade OSM
+Aemn,AEMN,Área de Expansão dos Ministérios Norte,,,[5300108],Comunidade OSM
+Agrícola,Agrícola,,,,[5300108],Comunidade OSM
+Aos,AOS,Área Octogonal Sul,,,[5300108],Comunidade OSM
+Apo,APO,Academia de Polícia,,,[5300108],Comunidade OSM
+Ar,Ar,Área,,,[5300108],Comunidade OSM
+Arie,ARIE,Área de Relevante Interesse Ecológico,,,[5300108],Comunidade OSM
+Avenida,Avenida,,,,[5300108],Comunidade OSM
+Avpr,AVPR,Área Verde de Proteção e Reserva,,,[5300108],Comunidade OSM
+Bl,Bl,Bloco,,,[5300108],Comunidade OSM
+Bot,BOT,Jardim Botânico,,,[5300108],Comunidade OSM
+Bsb,BSB,Brasília,,,[5300108],Comunidade OSM
+Ca,CA,Centro de Atividades (Lago Norte),,,[5300108],Comunidade OSM
+Caac,CAAC,Colônia Agrícola Águas Claras,,,[5300108],Comunidade OSM
+Cabs,CABS,Colônia Agrícola Bernardo Sayão,,,[5300108],Comunidade OSM
+Cadf,CADF,Centro Administrativo do Distrito Federal,,,[5300108],Comunidade OSM
+Caiapi,CAIAPI,Colônia Agrícola do Instituto de Aposentadoria e Pensões dos Industriários,,,[5300108],Comunidade OSM
+Caub,CAUB,Conglomerados Agrourbanos de Brasília,,,[5300108],Comunidade OSM
+Cavp,CAVP,Colônia Agrícola Vicente Pires,,,[5300108],Comunidade OSM
+Cavp,CAVP,Colônia Agrícola Vicente Pires,,,[5300108],Comunidade OSM
+Ccsw,CCSW,Centro Comercial Sudoeste,,,[5300108],Comunidade OSM
+Cen,CEN,Cemitério Norte,,,[5300108],Comunidade OSM
+Ces,CES,Cemitério Sul,,,[5300108],Comunidade OSM
+Ch,Ch,Chácara,,,[5300108],Comunidade OSM
+Chac,Ch,Chácara,,,[5300108],Comunidade OSM
+Cj,Cj,Conjunto,,,[5300108],Comunidade OSM
+Cnj,Cj,Conjunto,,,[5300108],Comunidade OSM
+Cl,CL,Comércio Local,,,[5300108],Comunidade OSM
+Cln,CLN,Comércio Local Noroeste,,,[5300108],Comunidade OSM
+Cln,CLN,Comércio Local Norte,,,[5300108],Comunidade OSM
+Clrn,CLRN,Comércio Local Residencial Norte,,,[5300108],Comunidade OSM
+Cls,CLS,Comércio Local Sul,,,[5300108],Comunidade OSM
+Clsw,CLSW,Comércio Local Sudoeste,,,[5300108],Comunidade OSM
+Cna,CNA,,,,[5300108],Comunidade OSM
+Cnb,CNB,,,,[5300108],Comunidade OSM
+Cnc,CNC,,,,[5300108],Comunidade OSM
+Cnd,CND,,,,[5300108],Comunidade OSM
+Cnf,CNF,,,,[5300108],Comunidade OSM
+Cng,CNG,,,,[5300108],Comunidade OSM
+Cnh,CNH,,,,[5300108],Comunidade OSM
+Cnl,CNL,,,,[5300108],Comunidade OSM
+Cnm,CNM,,,,[5300108],Comunidade OSM
+Cnn,CNN,,,,[5300108],Comunidade OSM
+Cnr,CNR,,,,[5300108],Comunidade OSM
+Col,Col,Colônia,,,[5300108],Comunidade OSM
+Cond,Cond,Condomínio,,,[5300108],Comunidade OSM
+Crn,CRN,Comércio Residencial Norte,,,[5300108],Comunidade OSM
+Crnw,CRNW,Comércio Residencial Noroeste,,,[5300108],Comunidade OSM
+Crs,CRS,Comércio Residencial Sul,,,[5300108],Comunidade OSM
+Cs,Cs,Casa,,,[5300108],Comunidade OSM
+Csa,CSA,,,,[5300108],Comunidade OSM
+Csb,CSB,,,,[5300108],Comunidade OSM
+Csc,CSC,,,,[5300108],Comunidade OSM
+Csd,CSD,,,,[5300108],Comunidade OSM
+Cse,CSE,,,,[5300108],Comunidade OSM
+Csf,CSF,,,,[5300108],Comunidade OSM
+Csg,CSG,,,,[5300108],Comunidade OSM
+Csl,CSL,,,,[5300108],Comunidade OSM
+Der,DER,,,,[5300108],Comunidade OSM
+Df,DF,,,,[5300108],Comunidade OSM
+Dfl,DFL,Acampamento DFL,,,[5300108],Comunidade OSM
+Dnocs,DNOCS,,,,[5300108],Comunidade OSM
+Dvo,DVO,Departamento de Viação e Obras,,,[5300108],Comunidade OSM
+Ed,Ed,Edifício,,,[5300108],Comunidade OSM
+Emi,EMI,Esplanada dos Ministérios,,,[5300108],Comunidade OSM
+Emo,EMO,Eixo Monumental,,,[5300108],Comunidade OSM
+Ent,Ent,Entrada,,,[5300108],Comunidade OSM
+Epaa,EPAA,Estrada Parque Armazenamento e Abastecimento,,,[5300108],Comunidade OSM
+Epac,EPAC,Estrada Parque Acampamento,,,[5300108],Comunidade OSM
+Epar,EPAR,Estrada Parque Aeroporto,,,[5300108],Comunidade OSM
+Epca,EPCA,Estrada Parque Centro de Atividades,,,[5300108],Comunidade OSM
+Epcl,EPCL,Estrada Parque Ceilândia,,,[5300108],Comunidade OSM
+Epct,EPCT,Estrada Parque Contorno,,,[5300108],Comunidade OSM
+Epcv,EPCV,Estrada Parque Cabeça do Veado,,,[5300108],Comunidade OSM
+Epdb,EPDB,Estrada Parque Dom Bosco,,,[5300108],Comunidade OSM
+Epgu,EPGU,Estrada Parque Guará,,,[5300108],Comunidade OSM
+Epia,EPIA,Estrada Parque Indústria e Abastecimento,,,[5300108],Comunidade OSM
+Epib,EPIB,Estrada Parque Interbairros,,,[5300108],Comunidade OSM
+Epig,EPIG,Estrada Parque Indústrias Gráficas,,,[5300108],Comunidade OSM
+Epip,EPIP,Estrada Parque Ipê,,,[5300108],Comunidade OSM
+Epjk,EPJK,Estrada Parque Juscelino Kubitschek,,,[5300108],Comunidade OSM
+Epna,EPNA,Estrada Parque das Nações,,,[5300108],Comunidade OSM
+Epnb,EPNB,Estrada Parque Núcleo Bandeirante,,,[5300108],Comunidade OSM
+Eppn,EPPN,Estrada Parque Península Norte,,,[5300108],Comunidade OSM
+Eppr,EPPR,Estrada Parque Paranoá,,,[5300108],Comunidade OSM
+Eptg,EPTG,Estrada Parque Taguatinga,,,[5300108],Comunidade OSM
+Eptm,EPTM,Estrada Parque Tamanduá,,,[5300108],Comunidade OSM
+Eptt,EPTT,Estrada Parque Torto,,,[5300108],Comunidade OSM
+Epub,EPUB,Estrada Parque Universidade de Brasília,,,[5300108],Comunidade OSM
+Epvb,EPVB,Estrada Parque Vargem Bonita,,,[5300108],Comunidade OSM
+Epvl,EPVL,Estrada Parque Vale,,,[5300108],Comunidade OSM
+Epvp,EPVP,Estrada Parque Vicente Pires,,,[5300108],Comunidade OSM
+Eq,EQ,Entrequadra,,,[5300108],Comunidade OSM
+Eq,EQ,Entrequadra,,,[5300108],Comunidade OSM
+Eqn,EQN,Entrequadra Norte,,,[5300108],Comunidade OSM
+Eqnj,EQNJ,,,,[5300108],Comunidade OSM
+Eqnl,EQNL,Entrequadra Norte L,,,[5300108],Comunidade OSM
+Eqnm,EQNM,,,,[5300108],Comunidade OSM
+Eqnn,EQNN,,,,[5300108],Comunidade OSM
+Eqno,EQNO,,,,[5300108],Comunidade OSM
+Eqnp,EQNP,,,,[5300108],Comunidade OSM
+Eqnw,EQNW,,,,[5300108],Comunidade OSM
+Eqs,EQS,Entrequadra Sul,,,[5300108],Comunidade OSM
+Eqsd,EQSD,,,,[5300108],Comunidade OSM
+Eqsw,EQSW,,,,[5300108],Comunidade OSM
+Erl,ERL,Eixo Rodoviário Leste,,,[5300108],Comunidade OSM
+Ern,ERN,Eixo Rodoviário Norte,,,[5300108],Comunidade OSM
+Ers,ERS,Eixo Rodoviário Sul,,,[5300108],Comunidade OSM
+Erw,ERW,Eixo Rodoviário Oeste,,,[5300108],Comunidade OSM
+Erw,ERW,Eixo Rodoviário Oeste,,,[5300108],Comunidade OSM
+Esaf,ESAF,Escola de Administração Fazendária,,,[5300108],Comunidade OSM
+Est,Est,Estrada,,,[5300108],Comunidade OSM
+Eto,ETO,Esplanada da Torre,,,[5300108],Comunidade OSM
+Fa,Fa,Fase,,,[5300108],Comunidade OSM
+Faz,Faz,Fazenda,,,[5300108],Comunidade OSM
+Gj,Gj,Granja,,,[5300108],Comunidade OSM
+Iapi,IAPI,,,,[5300108],Comunidade OSM
+Lt,Lt,Lote,,,[5300108],Comunidade OSM
+Lts,Lts,Lotes,,,[5300108],Comunidade OSM
+Ml,ML,Mansões do Lago,,,[5300108],Comunidade OSM
+Mod,Mod,Módulo,,,[5300108],Comunidade OSM
+Nr,NR,Núcleo Rural,,,[5300108],Comunidade OSM
+Pc,Pc,Praça,,,[5300108],Comunidade OSM
+Pch,PCH,Polígono de Captação Hídrica,,,[5300108],Comunidade OSM
+Pfb,PFB,Parque Ferroviário de Brasília,,,[5300108],Comunidade OSM
+Pfr,PFR,Plataforma Rodoviária,,,[5300108],Comunidade OSM
+Pmu,PMU,Praça Municipal,,,[5300108],Comunidade OSM
+Pqeat,PqEAT,Parque de Exposição Agropecuária do Torto,,,[5300108],Comunidade OSM
+Pqeb,PqEB,Parque Estação Biológica (Embrapa Asa Norte),,,[5300108],Comunidade OSM
+Pqen,PqEN,Parque Ecológico Norte,,,[5300108],Comunidade OSM
+Pqnb,PqNB,Parque Nacional de Brasília,,,[5300108],Comunidade OSM
+Proj,Proj,Projeção,,,[5300108],Comunidade OSM
+Prq,Prq,Parque,,,[5300108],Comunidade OSM
+Ptp,PTP,Praça dos Três Poderes,,,[5300108],Comunidade OSM
+Qa,QA,,,,[5300108],Comunidade OSM
+Qb,QB,,,,[5300108],Comunidade OSM
+Qbr,QBR,,,,[5300108],Comunidade OSM
+Qc,QC,,,,[5300108],Comunidade OSM
+Qcs,QCS,,,,[5300108],Comunidade OSM
+Qd,Qd,Quadra,,,[5300108],Comunidade OSM
+Qdnj,QDNJ,,,,[5300108],Comunidade OSM
+Qe,QE,Quadra Externa,,,[5300108],Comunidade OSM
+Qelc,QELC,Quadras Econômicas Lúcio Costa,,,[5300108],Comunidade OSM
+Qge,QGE,,,,[5300108],Comunidade OSM
+Qi,QI,Quadra Interna,,,[5300108],Comunidade OSM
+Qi,QI,,,,[5300108],Comunidade OSM
+Ql,QL,Quadra do Lago,,,[5300108],Comunidade OSM
+Ql,QL,,,,[5300108],Comunidade OSM
+Qms,QMS,Quadra Mista Sul,,,[5300108],Comunidade OSM
+Qmsw,QMSW,Quadra Mista Sudoeste,,,[5300108],Comunidade OSM
+Qn,QN,Quadra Comercial Norte,,,[5300108],Comunidade OSM
+Qna,QNA,,,,[5300108],Comunidade OSM
+Qnb,QNB,,,,[5300108],Comunidade OSM
+Qnc,QNC,,,,[5300108],Comunidade OSM
+Qnd,QND,,,,[5300108],Comunidade OSM
+Qne,QNE,,,,[5300108],Comunidade OSM
+Qnf,QNF,,,,[5300108],Comunidade OSM
+Qng,QNG,,,,[5300108],Comunidade OSM
+Qng,QNG,,,,[5300108],Comunidade OSM
+Qnh,QNH,,,,[5300108],Comunidade OSM
+Qnj,QNJ,,,,[5300108],Comunidade OSM
+Qnl,QNL,Quadra Norte L,,,[5300108],Comunidade OSM
+Qnm,QNM,,,,[5300108],Comunidade OSM
+Qnn,QNN,,,,[5300108],Comunidade OSM
+Qno,QNO,,,,[5300108],Comunidade OSM
+Qnp,QNP,,,,[5300108],Comunidade OSM
+Qnq,QNQ,,,,[5300108],Comunidade OSM
+Qnr,QNR,,,,[5300108],Comunidade OSM
+Qof,QOF,,,,[5300108],Comunidade OSM
+Qr,QR,Quadra Residencial,,,[5300108],Comunidade OSM
+Qra,QRA,,,,[5300108],Comunidade OSM
+Qrc,QRC,,,,[5300108],Comunidade OSM
+Qrg,QRG,,,,[5300108],Comunidade OSM
+Qri,QRI,,,,[5300108],Comunidade OSM
+Qro,QRO,,,,[5300108],Comunidade OSM
+Qrs,QRS,,,,[5300108],Comunidade OSM
+Qrsn,QRSN,,,,[5300108],Comunidade OSM
+Qrsw,QRSW,Quadra Residencial Sudoeste (Sudoeste Econômico),,,[5300108],Comunidade OSM
+Qs,QS,Quadra Comercial Sul,,,[5300108],Comunidade OSM
+Qsa,QSA,Quadra Sul A,,,[5300108],Comunidade OSM
+Qsb,QSB,,,,[5300108],Comunidade OSM
+Qsc,QSC,,,,[5300108],Comunidade OSM
+Qsd,QSD,,,,[5300108],Comunidade OSM
+Qse,QSE,,,,[5300108],Comunidade OSM
+Qsf,QSF,,,,[5300108],Comunidade OSM
+Rer,RER,Reserva Ecológica do Roncador,,,[5300108],Comunidade OSM
+Resid,Resid,Residencial,,,[5300108],Comunidade OSM
+Rod,Rod,Rodovia,,,[5300108],Comunidade OSM
+Saan,SAAN,Setor de Armazenagem e Abastecimento Norte,,,[5300108],Comunidade OSM
+Safn,SAFN,Setor de Administração Federal Norte,,,[5300108],Comunidade OSM
+Safs,SAFS,Setor de Administração Federal Sul,,,[5300108],Comunidade OSM
+Sai,SAI,Setor de Áreas Isoladas,,,[5300108],Comunidade OSM
+Sain,SAIN,Setor de Áreas Isoladas Norte,,,[5300108],Comunidade OSM
+Sais,SAIS,Setor de Áreas Isoladas Sul,,,[5300108],Comunidade OSM
+Saiso,SAISO,Setor de Áreas Isoladas Sudoeste,,,[5300108],Comunidade OSM
+Sam,SAM,Setor de Administração Municipal,,,[5300108],Comunidade OSM
+Samdu,SAMDU,Serviço de Assistência Médica e Domiciliar de Urgência,,,[5300108],Comunidade OSM
+San,SAN,Setor de Autarquias Norte,,,[5300108],Comunidade OSM
+Sas,SAS,Setor de Autarquias Sul,,,[5300108],Comunidade OSM
+Saun,SAUN,Setor de Autarquias Norte,,,[5300108],Comunidade OSM
+Saus,SAUS,Setor de Autarquias Sul,,,[5300108],Comunidade OSM
+Sbn,SBN,Setor Bancário Norte,,,[5300108],Comunidade OSM
+Sbs,SBS,Setor Bancário Sul,,,[5300108],Comunidade OSM
+Sce,SCE,Setor Central do Gama,,,[5300108],Comunidade OSM
+Sceen,SCEEN,Setor de Clubes Esportivos e Estádios Norte,,,[5300108],Comunidade OSM
+Scees,SCEES,Setor de Clubes Esportivos e Estádios Sul,,,[5300108],Comunidade OSM
+Scen,SCEN,Setor de Clubes Esportivos Norte,,,[5300108],Comunidade OSM
+Sces,SCES,Setor de Clubes Esportivos Sul,,,[5300108],Comunidade OSM
+Scia,SCIA,Setor Complementar de Indústria e Abastecimento,,,[5300108],Comunidade OSM
+Scln,SCLN,,,,[5300108],Comunidade OSM
+Sclrn,SCLRN,Setor Comercial Local Residencial Norte,,,[5300108],Comunidade OSM
+Scn,SCN,Setor Comercial Norte,,,[5300108],Comunidade OSM
+Scrn,SCRN,Setor Comercial e Residencial Norte,,,[5300108],Comunidade OSM
+Scrs,SCRS,Setor Comercial e Residencial Sul,,,[5300108],Comunidade OSM
+Scs,SCS,Setor Comercial Sul,,,[5300108],Comunidade OSM
+Sctn,SCTN,Setor Cultural Norte (Teatro Nacional),,,[5300108],Comunidade OSM
+Scts,SCTS,Setor Cultural Sul,,,[5300108],Comunidade OSM
+Sdc,SDC,Setor de Divulgação Cultural,,,[5300108],Comunidade OSM
+Sde,SDE,,,,[5300108],Comunidade OSM
+Sdmc,SDMC,Setor de Materiais de Construção,,,[5300108],Comunidade OSM
+Sdn,SDN,Setor de Diversões Norte,,,[5300108],Comunidade OSM
+Sds,SDS,Setor de Diversões Sul,,,[5300108],Comunidade OSM
+Sedb,SEDB,Setor Ermida Dom Bosco,,,[5300108],Comunidade OSM
+Sen,SEN,Setor de Embaixadas Norte,,,[5300108],Comunidade OSM
+Sen,SEN,Setor de Embaixadas Norte,,,[5300108],Comunidade OSM
+Sepn,SEPN,Setor de Edifícios Públicos Norte,,,[5300108],Comunidade OSM
+Seps,SEPS,Setor de Edifícios Públicos Sul,,,[5300108],Comunidade OSM
+Ses,SES,Setor de Embaixadas Sul,,,[5300108],Comunidade OSM
+Seups,SEUPS,Setor de Edifícios e Utilidades Públicas Sul,,,[5300108],Comunidade OSM
+Sfa,SFA,Zona Funcional-Administrativa,,,[5300108],Comunidade OSM
+Sga,SGA,Setor de Grandes Áreas,,,[5300108],Comunidade OSM
+Sgan,SGAN,Setor de Grandes Áreas Norte,,,[5300108],Comunidade OSM
+Sgap,SGAP,Setor de Grandes Áreas Públicas,,,[5300108],Comunidade OSM
+Sgas,SGAS,Setor de Grandes Áreas Sul,,,[5300108],Comunidade OSM
+Sgcv,SGCV,Setor de Garagens e Concessionárias de Veículos,,,[5300108],Comunidade OSM
+Sgcv,SGCV,Setor de Garagens e Concessionárias de Veículos,,,[5300108],Comunidade OSM
+Sgmn,SGMN,Setor de Garagens dos Ministérios Norte,,,[5300108],Comunidade OSM
+Sgo,SGO,Setor de Garagens Oficiais ou Setor de Garagens e Oficinas Norte,,,[5300108],Comunidade OSM
+Sgon,SGON,Setor de Garagens Oficiais ou Setor de Garagens e Oficinas Norte,,,[5300108],Comunidade OSM
+Sh,SH,Setor Habitacional,,,[5300108],Comunidade OSM
+Sha,SHA,Setor Habitacional Arniqueiras,,,[5300108],Comunidade OSM
+Shb,SHB,Setor Habitacional Buritis,,,[5300108],Comunidade OSM
+Shcao,SHCAO,,,,[5300108],Comunidade OSM
+Shces,SHCES,Setor de Habitações Coletivas Econômicas Sul,,,[5300108],Comunidade OSM
+Shcgn,SHCGN,Setor de Habitações Coletivas Geminadas Norte,,,[5300108],Comunidade OSM
+Shcgs,SHCGS,Setor de Habitações Coletivas Geminadas Sul,,,[5300108],Comunidade OSM
+Shcn,SHCN,Setor de Habitações Coletivas Norte,,,[5300108],Comunidade OSM
+Shcnw,SHCNW,Setor de Habitações Coletivas Noroeste,,,[5300108],Comunidade OSM
+Shcs,SHCS,Setor de Habitações Coletivas Sul,,,[5300108],Comunidade OSM
+Shcsw,SHCSW,Setor de Habitações Coletivas Sudoeste,,,[5300108],Comunidade OSM
+Shd,SHD,Setor de Hotéis e Diversões,,,[5300108],Comunidade OSM
+Shep,SHEP,Setor Habitacional Estrada Parque,,,[5300108],Comunidade OSM
+Shigs,SHIGS,Setor de Habitações Individuais Geminadas Sul,,,[5300108],Comunidade OSM
+Shin,SHIN,Setor de Habitações Individuais Norte,,,[5300108],Comunidade OSM
+Ship,SHIP,Setor Hípico,,,[5300108],Comunidade OSM
+Shis,SHIS,Setor de Habitações Individuais Sul,,,[5300108],Comunidade OSM
+Shisg,SHISG,Setor de Habitações de Interesse Social do Gama,,,[5300108],Comunidade OSM
+Shjb,SHJB,Setor Habitacional Jardim Botânico,,,[5300108],Comunidade OSM
+Shjm,SHJM,Setor Habitacional Jardim Mangueiral,,,[5300108],Comunidade OSM
+Shln,SHLN,Setor Hospitalar Local Norte,,,[5300108],Comunidade OSM
+Shls,SHLS,Setor Hospitalar Local Sul,,,[5300108],Comunidade OSM
+Shlsw,SHLSW,Setor Hospitalar Local Sudoeste,,,[5300108],Comunidade OSM
+Shma,SHMA,Setor Habitacional Jardins Mangueiral,,,[5300108],Comunidade OSM
+Shms,SHMS,,,,[5300108],Comunidade OSM
+Shn,SHN,Setor Hoteleiro Norte,,,[5300108],Comunidade OSM
+Shnc,SHNC,Setor Habitacional Nova Colina,,,[5300108],Comunidade OSM
+Shpan,SHPAN,Setor Habitacional Ponte Alta Norte,,,[5300108],Comunidade OSM
+Shps,SHPS,Setor Habitacional Por do Sol,,,[5300108],Comunidade OSM
+Shpt,SHPT,Setor Habitacional Ponte de Terra,,,[5300108],Comunidade OSM
+Shs,SHS,Setor Hoteleiro Sul,,,[5300108],Comunidade OSM
+Shsn,SHSN,Setor Habitacional Sol Nascente,,,[5300108],Comunidade OSM
+Shtn,SHTN,Setor de Hotéis e Turismo Norte,,,[5300108],Comunidade OSM
+Shto,SHTo,Setor Habitacional Tororó,,,[5300108],Comunidade OSM
+Shtq,SHTQ,Setor Habitacional Taquari,,,[5300108],Comunidade OSM
+Shts,SHTS,Setor de Hotéis e Turismo Sul,,,[5300108],Comunidade OSM
+Shvp,SHVP,Setor Habitacional Vicente Pires,,,[5300108],Comunidade OSM
+Sia,SIA,Setor de Indústria e Abastecimento,,,[5300108],Comunidade OSM
+Sibs,SIBS,Setor de Indústrias Bernardo Sayão,,,[5300108],Comunidade OSM
+Sig,SIG,Setor de Indústrias Gráficas,,,[5300108],Comunidade OSM
+Sind,SIND,Setor Industrial do Gama,,,[5300108],Comunidade OSM
+Sit,SIT,Setor Invernada do Torto,,,[5300108],Comunidade OSM
+Sl,Sl,Sala,,,[5300108],Comunidade OSM
+Sle,SLE,Setor Leste do Gama,,,[5300108],Comunidade OSM
+Slj,Slj,Sobreloja,,,[5300108],Comunidade OSM
+Sma,SMA,Setor de Múltiplas Atividades do Gama,,,[5300108],Comunidade OSM
+Smag,SMAG,Setor de Múltiplas Atividades do Gama,,,[5300108],Comunidade OSM
+Sman,SMAN,Setor de Múltiplas Atividades Norte,,,[5300108],Comunidade OSM
+Smas,SMAS,Setor de Múltiplas Atividades Sul,,,[5300108],Comunidade OSM
+Smas,SMAS,Setor de Múltiplas Atividades Sul,,,[5300108],Comunidade OSM
+Smc,SMC,Setor Militar Complementar,,,[5300108],Comunidade OSM
+Smdb,SMDB,Setor de Mansões Dom Bosco,,,[5300108],Comunidade OSM
+Smhn,SMHN,Setor Médico Hospitalar Norte,,,[5300108],Comunidade OSM
+Smhs,SMHS,Setor Médico Hospitalar Sul,,,[5300108],Comunidade OSM
+Smiln,SMILN,,,,[5300108],Comunidade OSM
+Smin,SMIN,Setor de Mansões Isoladas Norte,,,[5300108],Comunidade OSM
+Sml,SML,Setor de Mansões Leste,,,[5300108],Comunidade OSM
+Smln,SMLN,Setor de Mansões Lago Norte,,,[5300108],Comunidade OSM
+Smpw,SMPW,Setor de Mansões Park Way,,,[5300108],Comunidade OSM
+Smse,SMSE,Setor de Mansões Sudeste,,,[5300108],Comunidade OSM
+Smt,SMT,,,,[5300108],Comunidade OSM
+Smu,SMU,Setor Militar Urbano,,,[5300108],Comunidade OSM
+Sno,SNO,Setor Norte do Gama,,,[5300108],Comunidade OSM
+So,SO,Setor de Oficinas,,,[5300108],Comunidade OSM
+Soe,SOE,Setor Oeste do Gama,,,[5300108],Comunidade OSM
+Sof,SOF,Setor de Oficinas,,,[5300108],Comunidade OSM
+Sofn,SOFN,Setor de Oficinas Norte,,,[5300108],Comunidade OSM
+Sofs,SOFS,Setor de Oficinas Sul,,,[5300108],Comunidade OSM
+Sopi,SOPI,Setor de Oficinas e Pequenas Indústrias,,,[5300108],Comunidade OSM
+Splm,SPLM,Setor Placa da Mercedes,,,[5300108],Comunidade OSM
+Spmn,SPMN,Setor de Postos e Moteis,,,[5300108],Comunidade OSM
+Spo,SPO,Setor Policial,,,[5300108],Comunidade OSM
+Spp,SPP,Setor Palácio Presidencial,,,[5300108],Comunidade OSM
+Spvp,SPVP,Setor de Preservação da Vila Planalto,,,[5300108],Comunidade OSM
+Sqa,SQA,,,,[5300108],Comunidade OSM
+Sqb,SQB,,,,[5300108],Comunidade OSM
+Sqn,SQN,Superquadra Norte,,,[5300108],Comunidade OSM
+Sqnw,SQNW,Superquadra Noroeste,,,[5300108],Comunidade OSM
+Sqps,SQPS,,,,[5300108],Comunidade OSM
+Sqs,SQS,Superquadra Sul,,,[5300108],Comunidade OSM
+Sqsw,SQSW,Superquadra Sudoeste,,,[5300108],Comunidade OSM
+Sres,SRES,Setor de Residências Econômicas Sul,,,[5300108],Comunidade OSM
+Sria,SRIA,Setor Residencial Industria e Abastecimento,,,[5300108],Comunidade OSM
+Sria,SRIA,Setor Residencial Indústria e Abastecimento,,,[5300108],Comunidade OSM
+Sro,SRO,,,,[5300108],Comunidade OSM
+Srpn,SRPN,Setor de Recreação Pública Norte (Setor Esportivo Estádio Mané Garrincha),,,[5300108],Comunidade OSM
+Srps,SRPS,Setor de Recreação Pública Sul (Parque da Cidade Sarah Kubitschek),,,[5300108],Comunidade OSM
+Srtvn,SRTVN,Setor de Rádio e Televisão Norte,,,[5300108],Comunidade OSM
+Srtvs,SRTVS,Setor de Rádio e Televisão Sul,,,[5300108],Comunidade OSM
+Ssu,SSU,Setor Sul do Gama,,,[5300108],Comunidade OSM
+St,St,Setor,,,[5300108],Comunidade OSM
+Stn,STN,Setor Terminal Norte,,,[5300108],Comunidade OSM
+Strc,STRC,Setor de Transporte Regional de Cargas,,,[5300108],Comunidade OSM
+Sts,STS,Setor Terminal Sul,,,[5300108],Comunidade OSM
+Tr,Tr,Trecho,,,[5300108],Comunidade OSM
+Unb,UnB,Universidade de Brasília,,,[5300108],Comunidade OSM
+Vl,Vl,Vila,,,[5300108],Comunidade OSM
+Vpla,VPLA,Vila Planalto,,,[5300108],Comunidade OSM
+Zc,ZC,Zona Central,,,[5300108],Comunidade OSM
+Zca,ZCA,Zona Cívico-Administrativa,,,[5300108],Comunidade OSM
+Ze,ZE,Zona Especial,,,[5300108],Comunidade OSM
+Zfn,ZfN,Zona Industrial,,,[5300108],Comunidade OSM
+Zi,ZI,Zona Institucional,,,[5300108],Comunidade OSM
+Zr,ZR,Zona Residencial,,,[5300108],Comunidade OSM
+Zv,ZV,Zona Verde,,,[5300108],Comunidade OSM
