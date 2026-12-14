@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="cnefe-validator" default="dist" basedir=".">
+    <property name="josm.jar" value="/usr/share/josm/josm.jar"/>
+    <property name="src.dir" value="."/>
+    <property name="build.dir" value="build"/>
+    <property name="dist.dir" value="dist"/>
+    <property name="plugin.jar" value="${dist.dir}/cnefe.jar"/>
+    <property name="docs.url" value="https://github.com/santamariense/ibgecnefe2022toosm/tree/main/other_tools/josm_plugins/cnefe-2022"/>
+
+    <target name="init">
+        <mkdir dir="${build.dir}"/>
+        <mkdir dir="${dist.dir}"/>
+        <tstamp>
+            <format property="build.tstamp" pattern="yyyy-MM-dd'T'HH:mm:ss'Z'" timezone="UTC"/>
+            <format property="plugin.version" pattern="yyyy.MM.dd.HHmmss" timezone="UTC"/>
+        </tstamp>
+    </target>
+
+    <target name="compile" depends="init">
+        <javac srcdir="${src.dir}" destdir="${build.dir}" includeantruntime="false" source="11" target="11" encoding="UTF-8">
+            <classpath>
+                <pathelement location="${josm.jar}"/>
+            </classpath>
+            <include name="org/openstreetmap/josm/plugins/cnefe/**/*.java"/>
+        </javac>
+    </target>
+
+    <target name="dist" depends="compile">
+        <!-- Gera índice com os arquivos .mapcss da pasta mapcss_files/ (se existir) -->
+        <fileset id="mapcss.fileset" dir="mapcss_files" includes="*.mapcss" erroronmissingdir="false"/>
+        <pathconvert pathsep="&#10;" property="mapcss.index.content" refid="mapcss.fileset">
+            <flattenmapper/>
+        </pathconvert>
+        <mkdir dir="${build.dir}/mapcss_files"/>
+        <echo file="${build.dir}/mapcss_files/index.list" encoding="UTF-8" message="${mapcss.index.content}"/>
+
+        <jar destfile="${plugin.jar}">
+            <!-- Empacota as classes compiladas e o índice mapcss_files/index.list -->
+            <fileset dir="${build.dir}"/>
+            <!-- Empacota a pasta images para dentro do jar (images/icon.png) -->
+            <fileset dir="." erroronmissingdir="false">
+                <include name="images/**"/>
+            </fileset>
+            <!-- Empacota todos os .mapcss de mapcss_files/ -->
+            <fileset dir="." erroronmissingdir="false">
+                <include name="mapcss_files/*.mapcss"/>
+            </fileset>
+            <manifest>
+                <attribute name="Plugin-Class" value="org.openstreetmap.josm.plugins.cnefe.CnefePlugin"/>
+                <attribute name="Plugin-Icon" value="images/icon.png"/>
+                <attribute name="Plugin-Version" value="${plugin.version}"/>
+                <attribute name="Plugin-Date" value="${build.tstamp}"/>
+                <attribute name="Plugin-Mainversion" value="18000"/>
+                <attribute name="Plugin-Description" value="In Brazil: Tools for mapping, validating, merging, and resolving address and place conflicts in OpenStreetMap using CNEFE 2022 / IBGE data. Docs: ${docs.url}"/>
+                <attribute name="pt_BR_Plugin-Description" value="Ferramentas para mapeamento, validacao, mesclagem e resolucao de conflitos de enderecos e lugares no OpenStreetMap com dados do CNEFE 2022 / IBGE. Docs: ${docs.url}"/>
+                <attribute name="pt_Plugin-Description" value="Ferramentas para mapeamento, validacao, mesclagem e resolucao de conflitos de enderecos e lugares no OpenStreetMap com dados do CNEFE 2022 / IBGE. Docs: ${docs.url}"/>
+                <attribute name="es_Plugin-Description" value="Herramientas para el mapeo, validacion, fusion y resolucion de conflictos de direcciones y lugares en OpenStreetMap con datos del CNEFE 2022 / IBGE. Docs: ${docs.url}"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="clean">
+        <delete dir="${build.dir}"/>
+        <delete dir="${dist.dir}"/>
+    </target>
+</project>

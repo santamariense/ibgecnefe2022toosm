@@ -1,0 +1,18 @@
+/* Maintain thin line width without overriding line colors */
+way[highway][name][highway!="platform"][highway!="emergency_access_point"] {
+    width: 1;
+}
+
+/* Render text filled (no halo/outline effect), 30px size, and offset farther from the line */
+way|z18-[highway][name][highway!="platform"][highway!="emergency_access_point"] {
+    font-size: 15;
+    text-color: gray;
+    text-position: line;
+    text: eval(tag("name"));
+    text-offset: 20; /* Pushed farther away from the line */
+    text-halo-radius: 0; /* Ensures text is solid/filled, not empty inside */
+}
+
+way|z-17[highway][name][highway!="platform"][highway!="emergency_access_point"] {
+    text: "";
+}

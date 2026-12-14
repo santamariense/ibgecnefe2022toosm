@@ -1,0 +1,95 @@
+meta {
+    title: "CNEFE - Destaca selecionados, esmaece os demais";
+    description: "Escurece tudo (incluindo rodovias e rios) e destaca apenas selecionados.";
+    version: "1.2";
+}
+
+/* =========================================================
+   1. UNSELECTED: Override all sublayers (highways, rivers, casings)
+   ========================================================= */
+node!:selected::* {
+    symbol-shape: circle;
+    symbol-size: 5;
+    symbol-fill-color: #333333;
+    symbol-stroke-color: #1a1a1a;
+    symbol-stroke-width: 1;
+    icon-opacity: 0.2;
+    text-color: #4d4d4d;
+    text-halo-radius: 0;
+    major-z-index: 1;
+    z-index: -1;
+}
+
+way!:selected::*,
+way[highway]!:selected::*,
+way[waterway]!:selected::*,
+way[railway]!:selected::* {
+    color: #2b2b2b;
+    width: 1.5;
+    opacity: 0.65;
+    dashes: none;
+    casing-width: 0;
+    casing-color: none;
+    text-color: #4d4d4d;
+    text-halo-radius: 0;
+    major-z-index: 1;
+    z-index: -1;
+}
+
+area!:selected::*,
+area[building]!:selected::*,
+area[landuse]!:selected::*,
+area[natural]!:selected::* {
+    color: #262626;
+    width: 1;
+    casing-width: 0;
+    fill-color: #1f1f1f;
+    fill-opacity: 0.35;
+    icon-opacity: 0.2;
+    text-color: #4d4d4d;
+    text-halo-radius: 0;
+    major-z-index: 1;
+    z-index: -2;
+}
+
+/* =========================================================
+   2. SELECTED: High contrast on top layer
+   ========================================================= */
+node:selected {
+    symbol-shape: circle;
+    symbol-size: 14;
+    symbol-fill-color: #ffea00;
+    symbol-stroke-color: #ff1744;
+    symbol-stroke-width: 3.5;
+    icon-opacity: 1.0;
+    text-color: #000000;
+    text-halo-color: #ffea00;
+    text-halo-radius: 3;
+    major-z-index: 10;
+    z-index: 10;
+}
+
+way:selected {
+    color: #ffea00;
+    width: 5;
+    casing-color: #ff1744;
+    casing-width: 4;
+    casing-opacity: 0.85;
+    text-color: #000000;
+    text-halo-color: #ffea00;
+    text-halo-radius: 3;
+    major-z-index: 10;
+    z-index: 10;
+}
+
+area:selected {
+    color: #ff1744;
+    width: 4;
+    casing-color: #ffea00;
+    casing-width: 3;
+    fill-color: #ffea00;
+    fill-opacity: 0.55;
+    icon-opacity: 1.0;
+    major-z-index: 9;
+    z-index: 9;
+}
