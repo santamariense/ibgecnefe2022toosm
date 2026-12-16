@@ -40,6 +40,9 @@ public final class CnefeMvtTokenSync {
     private static final long STARTUP_DELAY_MS = 1500L;
     private static final AtomicBoolean RUNNING = new AtomicBoolean(false);
     private static volatile String cachedVerifiedUid = "";
+    private static volatile boolean lastKnownApproved = false;
+    private static volatile boolean statusCheckedOnce = false;
+    private static volatile String lastDenialHtmlMessage = "";
 
     private CnefeMvtTokenSync() {
     }
@@ -53,16 +56,23 @@ public final class CnefeMvtTokenSync {
     }
 
     /**
-     * Tenta resolver o UID numérico autenticado do usuário no JOSM em cascata:
-     * 1) UserIdentityManager em memória
-     * 2) Assinatura nativa do OsmApi (OAuth 1.0a antigo, OAuth 2.0 e Basic gerenciados pelo núcleo)
-     * 3) Tokens OAuth 2.0 nas preferências do JOSM
-     * 4) CredentialsManager / CredentialManager (usado pelo JOSM e pelo plugin account_manager)
-     * 5) Authenticator padrão da JVM / JOSM
-     * 6) Preferências legadas (osm-server.username / osm-server.password)
+     * Chamado quando o usuário adiciona a camada de fundo "CNEFE 2022 / IBGE".
+     * Se o acesso MVT não estiver liberado (ou conta não confirmada), exibe a notificação.
      */
+    public static void onCnefeLayerAdded() {
+        if (!CnefePlugin.isPluginEnabled()) {
+            return;
+        }
+        if (statusCheckedOnce && !lastKnownApproved && !lastDenialHtmlMessage.isEmpty()) {
+            notifyUser(lastDenialHtmlMessage);
+            return;
+        }
+        if (!statusCheckedOnce) {
+            syncInternalAsync(false, true);
+        }
+    }
+
     public static String resolveAuthenticatedUserId() {
-        // Etapa 1: UserIdentityManager em memória
         String uimId = readUidFromUserIdentityManager();
         if (!uimId.isBlank()) {
             cachedVerifiedUid = uimId;
@@ -75,14 +85,12 @@ public final class CnefeMvtTokenSync {
 
         String baseUrl = getOsmApiBaseUrl();
 
-        // Etapa 2: Assinatura nativa do OsmApi (cobre OAuth 1.0a antigo e OAuth 2.0 interno)
         String uidFromOsmApiSign = fetchUidUsingOsmApiSigner(baseUrl);
         if (!uidFromOsmApiSign.isBlank()) {
             cachedVerifiedUid = uidFromOsmApiSign;
             return cachedVerifiedUid;
         }
 
-        // Etapas 3 a 6: Lista ordenada de cabeçalhos Authorization candidatos
         for (String authHeader : collectCandidateAuthHeaders(baseUrl)) {
             String uid = fetchUidWithAuthHeader(baseUrl, authHeader);
             if (!uid.isBlank()) {
@@ -166,9 +174,6 @@ public final class CnefeMvtTokenSync {
         }
     }
 
-    /**
-     * Etapa 2: Pede ao próprio OsmApi para assinar a conexão (suporta OAuth 1.0a antigo e OAuth 2.0).
-     */
     private static String fetchUidUsingOsmApiSigner(String baseUrl) {
         try {
             OsmApi api = OsmApi.getOsmApi();
@@ -213,13 +218,9 @@ public final class CnefeMvtTokenSync {
         }
     }
 
-    /**
-     * Etapas 3 a 6: Coleta todos os possíveis headers Authorization sem duplicar.
-     */
     private static List<String> collectCandidateAuthHeaders(String baseUrl) {
         Set<String> headers = new LinkedHashSet<>();
 
-        // Etapa 3: Preferências de OAuth 2.0 do JOSM
         String[] oauth2Keys = {
             "osm-oauth2.access-token",
             "oauth.access-token",
@@ -233,13 +234,9 @@ public final class CnefeMvtTokenSync {
             }
         }
 
-        // Etapa 4: CredentialsManager / CredentialManager (usado pelo JOSM e pelo plugin account_manager)
         addCredentialsManagerHeaders(headers, baseUrl);
-
-        // Etapa 5: Authenticator padrão da JVM / JOSM
         addJvmAuthenticatorHeaders(headers, baseUrl);
 
-        // Etapa 6: Preferências legadas (osm-server.username + osm-server.password)
         String prefUser = Config.getPref().get("osm-server.username", "").trim();
         String prefPass = Config.getPref().get("osm-server.password", "").trim();
         if (!prefUser.isEmpty() && !prefPass.isEmpty()) {
@@ -396,6 +393,10 @@ public final class CnefeMvtTokenSync {
         if (!manualTrigger && !isAutoSyncEnabled()) {
             return;
         }
+        syncInternalAsync(manualTrigger, false);
+    }
+
+    private static void syncInternalAsync(boolean manualTrigger, boolean triggeredByLayerAdd) {
         if (!RUNNING.compareAndSet(false, true)) {
             if (manualTrigger) {
                 notifyUser("Já existe uma sincronização de token MVT em andamento.");
@@ -405,7 +406,7 @@ public final class CnefeMvtTokenSync {
 
         Thread worker = new Thread(() -> {
             try {
-                runSync(manualTrigger);
+                runSync(manualTrigger, triggeredByLayerAdd);
             } finally {
                 RUNNING.set(false);
             }
@@ -414,8 +415,8 @@ public final class CnefeMvtTokenSync {
         worker.start();
     }
 
-    private static void runSync(boolean manualTrigger) {
-        if (!manualTrigger) {
+    private static void runSync(boolean manualTrigger, boolean triggeredByLayerAdd) {
+        if (!manualTrigger && !triggeredByLayerAdd) {
             try {
                 Thread.sleep(STARTUP_DELAY_MS);
             } catch (InterruptedException ie) {
@@ -426,11 +427,14 @@ public final class CnefeMvtTokenSync {
 
         String uid = resolveAuthenticatedUserId();
         if (uid == null || !uid.matches("\\d+")) {
-            if (manualTrigger) {
-                notifyUser(
-                    "Não foi possível confirmar sua conta OSM no JOSM.<br>" +
-                    "<small>Verifique se o perfil está ativado no <b>Manage accounts</b> ou autenticado em <b>Editar → Preferências (F12) → Conexão OSM</b>.</small>"
-                );
+            lastKnownApproved = false;
+            lastDenialHtmlMessage =
+                "Não foi possível confirmar sua conta OSM no JOSM.<br>" +
+                "<small>Verifique se o perfil está ativado no <b>Manage accounts</b> ou autenticado em <b>Editar → Preferências (F12) → Conexão OSM</b>.</small>";
+            statusCheckedOnce = true;
+
+            if (manualTrigger || triggeredByLayerAdd) {
+                notifyUser(lastDenialHtmlMessage);
             }
             return;
         }
@@ -472,15 +476,26 @@ public final class CnefeMvtTokenSync {
             }
 
             if (!approved || mvtUrl.isEmpty()) {
-                if (manualTrigger) {
-                    String detail = !message.isEmpty() ? message : "Acesso MVT não liberado no momento.";
-                    if (!expiresStatus.isEmpty()) {
-                        detail += " (" + expiresStatus + ")";
-                    }
-                    notifyUser(escapeHtml(detail));
+                String detail = !message.isEmpty()
+                    ? message
+                    : "Acesso MVT não liberado no momento. Contribua na ferramenta de Logradouros para liberar.";
+                if (!expiresStatus.isEmpty()) {
+                    detail += " (" + expiresStatus + ")";
+                }
+
+                lastKnownApproved = false;
+                lastDenialHtmlMessage = escapeHtml(detail);
+                statusCheckedOnce = true;
+
+                if (manualTrigger || triggeredByLayerAdd) {
+                    notifyUser(lastDenialHtmlMessage);
                 }
                 return;
             }
+
+            lastKnownApproved = true;
+            lastDenialHtmlMessage = "";
+            statusCheckedOnce = true;
 
             String previousUrl = Config.getPref().get(CnefeConfigAction.PREF_MVT_URL, "");
             String normalizedNew = CnefeImageryManager.normalizeMvtUrl(mvtUrl);

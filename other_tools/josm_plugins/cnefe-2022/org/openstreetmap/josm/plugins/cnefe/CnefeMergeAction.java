@@ -2,9 +2,9 @@ package org.openstreetmap.josm.plugins.cnefe;
 
 import org.openstreetmap.josm.actions.JosmAction;
 import org.openstreetmap.josm.command.*;
-import org.openstreetmap.josm.data.osm.OsmPrimitive;
-import org.openstreetmap.josm.data.osm.Relation;
 import org.openstreetmap.josm.data.UndoRedoHandler;
+import org.openstreetmap.josm.data.osm.Node;
+import org.openstreetmap.josm.data.osm.OsmPrimitive;
 import org.openstreetmap.josm.gui.MainApplication;
 import org.openstreetmap.josm.tools.Shortcut;
 
@@ -22,7 +22,7 @@ public class CnefeMergeAction extends JosmAction {
         super(
             "Mesclar preservando ID mais antigo",
             "merge",
-            "Mescla dois objetos selecionados preservando o mais antigo com base no ID",
+            "Mescla dois nós soltos selecionados preservando o mais antigo com base no ID",
             Shortcut.registerShortcut(
                 "cnefe:merge",
                 "CNEFE: Mesclar Mais Antigo",
@@ -33,39 +33,44 @@ public class CnefeMergeAction extends JosmAction {
             "cnefe-merge", // toolbarId
             true           // installAdapters
         );
+        setEnabled(false);
     }
 
     public static CnefeMergeAction getInstance() {
         return INSTANCE;
     }
 
+    private boolean isStandaloneNode(OsmPrimitive p) {
+        if (!(p instanceof Node) || p.isDeleted()) {
+            return false;
+        }
+        Node node = (Node) p;
+        List<OsmPrimitive> referrers = node.getReferrers();
+        return referrers == null || referrers.isEmpty();
+    }
+
+    private boolean isValidTwoStandaloneNodesSelection(Collection<? extends OsmPrimitive> selection) {
+        if (!CnefePlugin.isPluginEnabled() || selection == null || selection.size() != 2) {
+            return false;
+        }
+        for (OsmPrimitive p : selection) {
+            if (!isStandaloneNode(p)) {
+                return false;
+            }
+        }
+        return true;
+    }
+
     @Override
     public void actionPerformed(ActionEvent e) {
         List<OsmPrimitive> selection = getSelectedOsmPrimitives();
-        if (selection.size() != 2) return;
+        if (!isValidTwoStandaloneNodesSelection(selection)) {
+            setEnabled(false);
+            return;
+        }
 
         OsmPrimitive p1 = selection.get(0);
         OsmPrimitive p2 = selection.get(1);
-
-        if (p1.getClass() != p2.getClass()) {
-            JOptionPane.showMessageDialog(
-                MainApplication.getMainFrame(),
-                "A mesclagem automática só é permitida entre objetos do mesmo tipo (Node com Node ou Way com Way).",
-                "CNEFE - Tipos Incompatíveis",
-                JOptionPane.WARNING_MESSAGE
-            );
-            return;
-        }
-
-        if (p1 instanceof Relation) {
-            JOptionPane.showMessageDialog(
-                MainApplication.getMainFrame(),
-                "A mesclagem automática de Relações não é suportada por segurança estrutural.",
-                "CNEFE - Operação Não Suportada",
-                JOptionPane.WARNING_MESSAGE
-            );
-            return;
-        }
 
         OsmPrimitive survivor = selectSurvivor(p1, p2);
         OsmPrimitive absorbed = (survivor == p1) ? p2 : p1;
@@ -214,16 +219,7 @@ public class CnefeMergeAction extends JosmAction {
 
     @Override
     protected void updateEnabledState(Collection<? extends OsmPrimitive> selection) {
-        if (selection == null || selection.size() != 2) {
-            setEnabled(false);
-            return;
-        }
-        Iterator<? extends OsmPrimitive> it = selection.iterator();
-        OsmPrimitive p1 = it.next();
-        OsmPrimitive p2 = it.next();
-
-        boolean enabled = (p1.getClass() == p2.getClass()) && !(p1 instanceof Relation);
-        setEnabled(enabled);
+        setEnabled(isValidTwoStandaloneNodesSelection(selection));
     }
 
     private OsmPrimitive selectSurvivor(OsmPrimitive p1, OsmPrimitive p2) {

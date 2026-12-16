@@ -5,8 +5,16 @@ import org.openstreetmap.josm.gui.MainApplication;
 import org.openstreetmap.josm.spi.preferences.Config;
 
 import javax.swing.*;
+import javax.swing.border.Border;
+import javax.swing.border.TitledBorder;
 import java.awt.*;
 import java.awt.event.ActionEvent;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.concurrent.atomic.AtomicInteger;
 
 public class CnefeConfigAction extends JosmAction {
     private static final CnefeConfigAction INSTANCE = new CnefeConfigAction();
@@ -19,9 +27,12 @@ public class CnefeConfigAction extends JosmAction {
     public static final String PREF_PLACE_LIVE = "plugins.cnefe.places.live";
     public static final String PREF_MVT_URL = "plugins.cnefe.mvt.url";
 
+    private static final Color SECTION_COLOR_A = new Color(0x3B, 0x7A, 0x9E);
+    private static final Color SECTION_COLOR_B = new Color(0xB8, 0x7A, 0x28);
+
     private CnefeConfigAction() {
         super(
-            "Configurações do CNEFE 2022...",
+            "Configurações do Plugin CNEFE 2022...",
             null,
             "Configura opções do plugin e do Validador CNEFE 2022",
             null,
@@ -31,6 +42,22 @@ public class CnefeConfigAction extends JosmAction {
 
     public static CnefeConfigAction getInstance() {
         return INSTANCE;
+    }
+
+    private static Border createAlternatingSectionBorder(String title, int sectionIndex) {
+        Color borderColor = (sectionIndex % 2 == 0) ? SECTION_COLOR_A : SECTION_COLOR_B;
+        Border line = BorderFactory.createLineBorder(borderColor, 2, true);
+        TitledBorder titled = BorderFactory.createTitledBorder(
+            line,
+            title,
+            TitledBorder.LEFT,
+            TitledBorder.TOP,
+            null,
+            borderColor
+        );
+        titled.setTitleFont(titled.getTitleFont().deriveFont(Font.BOLD));
+        Border padding = BorderFactory.createEmptyBorder(4, 8, 6, 8);
+        return BorderFactory.createCompoundBorder(titled, padding);
     }
 
     @Override
@@ -44,14 +71,17 @@ public class CnefeConfigAction extends JosmAction {
         String currentMvtUrl = Config.getPref().get(PREF_MVT_URL, "");
         boolean currentAutoSyncMvt = CnefeMvtTokenSync.isAutoSyncEnabled();
         boolean currentAutoUpdate = CnefeAutoUpdater.isAutoUpdateEnabled();
+        Set<String> enabledToolbarIds = CnefePlugin.getEnabledToolbarActionIds();
 
         JPanel mainPanel = new JPanel();
         mainPanel.setLayout(new BoxLayout(mainPanel, BoxLayout.Y_AXIS));
         mainPanel.setBorder(BorderFactory.createEmptyBorder(6, 6, 6, 6));
 
+        int sectionIdx = 0;
+
         // 1. Distância de proximidade (POIs / endereços)
         JPanel distancePanel = new JPanel(new BorderLayout(5, 5));
-        distancePanel.setBorder(BorderFactory.createTitledBorder(" Distância de Proximidade - Validação de POIs "));
+        distancePanel.setBorder(createAlternatingSectionBorder(" Distância de Proximidade - Validação de POIs ", sectionIdx++));
 
         int initialSliderVal = Math.max(0, Math.min(1000, (int) Math.round(currentDistance)));
         JLabel distanceLabel = new JLabel(String.format("Distância limite (metros)(padrão:30): %d", initialSliderVal));
@@ -71,7 +101,7 @@ public class CnefeConfigAction extends JosmAction {
         // 2. Possíveis Nomes de lugares duplicados
         JPanel placesPanel = new JPanel();
         placesPanel.setLayout(new BoxLayout(placesPanel, BoxLayout.Y_AXIS));
-        placesPanel.setBorder(BorderFactory.createTitledBorder(" Possíveis Nomes de lugares duplicados "));
+        placesPanel.setBorder(createAlternatingSectionBorder(" Possíveis Nomes de lugares duplicados ", sectionIdx++));
 
         JPanel farRow = new JPanel(new FlowLayout(FlowLayout.LEFT, 4, 2));
         farRow.add(new JLabel("Raio para nomes iguais ou similares (metros):"));
@@ -89,7 +119,7 @@ public class CnefeConfigAction extends JosmAction {
 
         // 3. Regras de Nomes Similares (102) e Proximidade/Tags Comuns (103)
         JPanel requireIbgePanel = new JPanel(new BorderLayout(5, 4));
-        requireIbgePanel.setBorder(BorderFactory.createTitledBorder(" Regras de Nomes Similares e Tags Comuns (102 e 103) "));
+        requireIbgePanel.setBorder(createAlternatingSectionBorder(" Regras de Nomes Similares e Tags Comuns (102 e 103) ", sectionIdx++));
 
         JCheckBox requireIbgeBox = new JCheckBox(
             "Exigir que apenas um item da dupla tenha IBGE:COD_UNICO_ENDERECO (e o outro não)",
@@ -108,10 +138,32 @@ public class CnefeConfigAction extends JosmAction {
         requireIbgePanel.add(requireIbgeBox, BorderLayout.NORTH);
         requireIbgePanel.add(requireIbgeInfo, BorderLayout.CENTER);
 
-        // 4. Camada MVT nas Imagens do JOSM
+        // 4. Botões na Barra de Ferramentas
+        JPanel toolbarPanel = new JPanel();
+        toolbarPanel.setLayout(new BoxLayout(toolbarPanel, BoxLayout.Y_AXIS));
+        toolbarPanel.setBorder(createAlternatingSectionBorder(" Botões da Barra de Ferramentas ", sectionIdx++));
+
+        Map<String, JCheckBox> toolbarCheckboxes = new LinkedHashMap<>();
+        List<Action> allToolbarActions = CnefePlugin.getAllToolbarActions();
+        for (Action act : allToolbarActions) {
+            String id = CnefePlugin.getToolbarActionId(act);
+            if (id == null || id.isBlank()) {
+                continue;
+            }
+            String trimmedId = id.trim();
+            Object nameObj = act.getValue(Action.NAME);
+            String label = (nameObj != null && !nameObj.toString().isBlank())
+                ? nameObj.toString().trim()
+                : trimmedId;
+            JCheckBox cb = new JCheckBox(label, enabledToolbarIds.contains(trimmedId));
+            toolbarCheckboxes.put(trimmedId, cb);
+            toolbarPanel.add(cb);
+        }
+
+        // 5. Camada MVT nas Imagens do JOSM
         JPanel mvtPanel = new JPanel();
         mvtPanel.setLayout(new BoxLayout(mvtPanel, BoxLayout.Y_AXIS));
-        mvtPanel.setBorder(BorderFactory.createTitledBorder(" Camada MVT nas Imagens do JOSM "));
+        mvtPanel.setBorder(createAlternatingSectionBorder(" Camada MVT nas Imagens do JOSM ", sectionIdx++));
 
         JTextField mvtUrlField = new JTextField(currentMvtUrl, 38);
         mvtUrlField.setToolTipText("URL MVT sincronizada automaticamente com sua conta OSM autenticada no JOSM");
@@ -158,9 +210,9 @@ public class CnefeConfigAction extends JosmAction {
         mvtPanel.add(Box.createVerticalStrut(2));
         mvtPanel.add(mvtInfo);
 
-        // 5. Atualização Automática do Plugin
+        // 6. Atualização Automática do Plugin
         JPanel autoUpdatePanel = new JPanel(new BorderLayout(5, 4));
-        autoUpdatePanel.setBorder(BorderFactory.createTitledBorder(" Atualização Automática do Plugin "));
+        autoUpdatePanel.setBorder(createAlternatingSectionBorder(" Atualização Automática do Plugin ", sectionIdx++));
 
         JCheckBox autoUpdateBox = new JCheckBox(
             "Verificar e baixar novas versões automaticamente ao iniciar o JOSM",
@@ -185,9 +237,9 @@ public class CnefeConfigAction extends JosmAction {
         autoUpdatePanel.add(autoUpdateRow, BorderLayout.NORTH);
         autoUpdatePanel.add(autoUpdateInfo, BorderLayout.CENTER);
 
-        // 6. Funcionalidade opcional de IBGE:COD_UNICO_ENDERECO duplicado
+        // 7. Funcionalidade opcional de IBGE:COD_UNICO_ENDERECO duplicado
         JPanel ibgePanel = new JPanel(new BorderLayout(5, 6));
-        ibgePanel.setBorder(BorderFactory.createTitledBorder(" IBGE:COD_UNICO_ENDERECO Duplicado "));
+        ibgePanel.setBorder(createAlternatingSectionBorder(" IBGE:COD_UNICO_ENDERECO Duplicado ", sectionIdx++));
 
         JCheckBox checkIbgeBox = new JCheckBox(
             "Ativar verificação e resolução de IBGE:COD_UNICO_ENDERECO duplicado",
@@ -206,26 +258,87 @@ public class CnefeConfigAction extends JosmAction {
         ibgePanel.add(infoLabel, BorderLayout.CENTER);
 
         mainPanel.add(distancePanel);
-        mainPanel.add(Box.createVerticalStrut(8));
+        mainPanel.add(Box.createVerticalStrut(10));
         mainPanel.add(placesPanel);
-        mainPanel.add(Box.createVerticalStrut(8));
+        mainPanel.add(Box.createVerticalStrut(10));
         mainPanel.add(requireIbgePanel);
-        mainPanel.add(Box.createVerticalStrut(8));
+        mainPanel.add(Box.createVerticalStrut(10));
+        mainPanel.add(toolbarPanel);
+        mainPanel.add(Box.createVerticalStrut(10));
         mainPanel.add(mvtPanel);
-        mainPanel.add(Box.createVerticalStrut(8));
+        mainPanel.add(Box.createVerticalStrut(10));
         mainPanel.add(autoUpdatePanel);
-        mainPanel.add(Box.createVerticalStrut(8));
+        mainPanel.add(Box.createVerticalStrut(10));
         mainPanel.add(ibgePanel);
 
+        JScrollPane scrollPane = new JScrollPane(mainPanel);
+        scrollPane.setBorder(BorderFactory.createEmptyBorder(4, 4, 4, 4));
+        scrollPane.getVerticalScrollBar().setUnitIncrement(16);
+        scrollPane.getHorizontalScrollBar().setUnitIncrement(16);
+
         while (true) {
-            int result = JOptionPane.showConfirmDialog(
+            AtomicInteger choice = new AtomicInteger(JOptionPane.CANCEL_OPTION);
+            JDialog dialog = new JDialog(
                 MainApplication.getMainFrame(),
-                mainPanel,
                 "CNEFE 2022 - Configurações",
-                JOptionPane.OK_CANCEL_OPTION,
-                JOptionPane.PLAIN_MESSAGE
+                Dialog.ModalityType.APPLICATION_MODAL
             );
 
+            JButton restoreButton = new JButton("Restaurar configurações iniciais");
+            JButton okButton = new JButton("OK");
+            JButton cancelButton = new JButton("Cancelar");
+
+            restoreButton.addActionListener(ev -> {
+                int confirm = JOptionPane.showConfirmDialog(
+                    dialog,
+                    "Deseja restaurar todas as configurações do CNEFE 2022 para os valores iniciais?",
+                    "Restaurar configurações iniciais",
+                    JOptionPane.YES_NO_OPTION,
+                    JOptionPane.QUESTION_MESSAGE
+                );
+                if (confirm == JOptionPane.YES_OPTION) {
+                    CnefePlugin.resetToDefaultSettings();
+                    dialog.dispose();
+                    JOptionPane.showMessageDialog(
+                        MainApplication.getMainFrame(),
+                        "Configurações iniciais restauradas.",
+                        "CNEFE 2022",
+                        JOptionPane.INFORMATION_MESSAGE
+                    );
+                }
+            });
+
+            okButton.addActionListener(ev -> {
+                choice.set(JOptionPane.OK_OPTION);
+                dialog.dispose();
+            });
+            cancelButton.addActionListener(ev -> {
+                choice.set(JOptionPane.CANCEL_OPTION);
+                dialog.dispose();
+            });
+
+            JPanel buttonPanel = new JPanel(new BorderLayout(8, 4));
+            JPanel leftButtons = new JPanel(new FlowLayout(FlowLayout.LEFT, 4, 0));
+            leftButtons.add(restoreButton);
+            JPanel rightButtons = new JPanel(new FlowLayout(FlowLayout.RIGHT, 8, 0));
+            rightButtons.add(okButton);
+            rightButtons.add(cancelButton);
+            buttonPanel.add(leftButtons, BorderLayout.WEST);
+            buttonPanel.add(rightButtons, BorderLayout.EAST);
+
+            JPanel root = new JPanel(new BorderLayout(4, 4));
+            root.add(scrollPane, BorderLayout.CENTER);
+            root.add(buttonPanel, BorderLayout.SOUTH);
+
+            dialog.setContentPane(root);
+            dialog.getRootPane().setDefaultButton(okButton);
+            dialog.setMinimumSize(new Dimension(440, 280));
+            dialog.setSize(new Dimension(560, 620));
+            dialog.setResizable(true);
+            dialog.setLocationRelativeTo(MainApplication.getMainFrame());
+            dialog.setVisible(true);
+
+            int result = choice.get();
             if (result != JOptionPane.OK_OPTION) {
                 return;
             }
@@ -243,6 +356,13 @@ public class CnefeConfigAction extends JosmAction {
                 continue;
             }
 
+            Set<String> selectedToolbarIds = new LinkedHashSet<>();
+            for (Map.Entry<String, JCheckBox> entry : toolbarCheckboxes.entrySet()) {
+                if (entry.getValue().isSelected()) {
+                    selectedToolbarIds.add(entry.getKey());
+                }
+            }
+
             Config.getPref().putDouble(PREF_DISTANCE, slider.getValue());
             Config.getPref().putDouble(PREF_PLACE_FAR_METERS, ((Number) farSpinner.getValue()).doubleValue());
             Config.getPref().putBoolean(PREF_PLACE_LIVE, liveBox.isSelected());
@@ -250,6 +370,7 @@ public class CnefeConfigAction extends JosmAction {
             Config.getPref().putBoolean(CnefeMvtTokenSync.PREF_MVT_AUTO_SYNC, autoSyncMvtBox.isSelected());
             Config.getPref().putBoolean(CnefeAutoUpdater.PREF_AUTO_UPDATE, autoUpdateBox.isSelected());
             Config.getPref().putBoolean(PREF_CHECK_DUPLICATE_IBGE, checkIbgeBox.isSelected());
+            CnefePlugin.setEnabledToolbarActionIds(selectedToolbarIds);
 
             try {
                 CnefeImageryManager.syncImageryEntry(normalizedUrl, currentMvtUrl);

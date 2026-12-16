@@ -15,21 +15,23 @@ and resolving address conflicts using data adapted from Brazil's **CNEFE
 
 Everything lives in the **CNEFE 2022** menu in JOSM's top menu bar. The
 main tools are also registered as buttons in the JOSM toolbar (yellow
-buttons, placed right after *Undo/Redo*).
+buttons, placed right after *Undo/Redo*). Actions that depend on the
+selection stay disabled until a valid selection is made.
 
 | Menu entry | Shortcut | Purpose |
 |---|---|---|
-| Resolver IBGE:COD_UNICO_ENDERECO duplicado | `Alt+Ctrl+W` | Resolve overlapping CNEFE IDs between two objects |
-| Mesclar preservando ID mais antigo | `Alt+Ctrl+M` | Merge two objects keeping the oldest OSM ID |
-| Organizador de nomes | — | Reorganize name tags of streets or places |
-| Organizar de múltiplos CEPs por via | — | Manage several postal codes per street |
+| Ligar/Desligar plugin | — | Turn the plugin's tools on or off |
+| Resolver IBGE:COD_UNICO_ENDERECO duplicado |  | Resolve overlapping CNEFE IDs between two objects |
+| Mesclar preservando ID mais antigo |  | Merge two standalone nodes keeping the oldest OSM ID |
+| Organizador de nomes | — | Reorganize name tags of streets |
+| Organizador de múltiplos CEPs por via | — | Manage several postal codes per street |
 | Destacar selecionados automaticamente | — | Toggle auto-highlight of the selection |
 | Baixar dados do Overpass... | — | Download a municipality's data from Overpass |
 | Copiar name=* da camada de fundo | — | Click-to-copy street names from a background layer |
-| Configurações do CNEFE 2022... | — | Plugin settings |
+| Configurações do Plugin CNEFE 2022... | — | Plugin settings |
 | Links e Ferramentas Web | — | Quick links to the CNEFE web tools |
 | Filtro Mostrar Apenas | — | Preset JOSM filters |
-| Sobre o CNEFE 2022 | — | About dialog |
+| Sobre o plugin CNEFE 2022 para OpenStreetMap | — | About dialog |
 
 Actions without a default shortcut can be bound in
 **Edit > Preferences > Shortcuts** (search for "CNEFE").
@@ -87,15 +89,15 @@ Validator:
 
 ### 3. Editing & Conflict Resolution Tools
 
--   **Merge Preserving Oldest ID (`Alt+Ctrl+M`):**
-    -   Merges two selected primitives of the same type (`Node` + `Node`
-        or `Way` + `Way`), keeping the oldest OSM ID (or existing server
-        object over a newly created one). Relations are not supported.
+-   **Merge Preserving Oldest ID ():**
+    -   Merges two selected standalone nodes (not part of any way or
+        relation), keeping the oldest OSM ID (or existing server object
+        over a newly created one). Ways and relations are not supported.
     -   Opens an interactive conflict resolution table whenever both
         objects have different values for the same tag key, allowing you
         to pick either value, concatenate them (`val1;val2`), or drop
         the tag.
--   **Resolve Duplicate `IBGE:COD_UNICO_ENDERECO` (`Alt+Ctrl+W`):**
+-   **Resolve Duplicate `IBGE:COD_UNICO_ENDERECO` ():**
     -   Compares two selected objects side-by-side when they share
         overlapping CNEFE IDs (available when duplicate IBGE checking is
         enabled in settings).
@@ -107,17 +109,15 @@ Validator:
 
 Reorganizes name tags of the selected objects in a card-based dialog.
 
--   **Scope:** all selected objects must be either `type:way` with
-    `highway=*` (streets) **or** objects with `place=*`. Mixed
-    selections are rejected. When more than one object is selected, all
-    of them must already carry identical name tags.
+-   **Scope:** streets only. Every selected object must be a `type:way`
+    with `highway=*` and `name=*`, and when more than one way is
+    selected, all of them must share the same `name`.
 -   **Managed tags:** `name`, `alt_name`, `old_name`, `loc_name`,
     `official_name` and `short_name`.
 -   Each value is a card. Edit it in place, or **drag it** (by the `⠿`
     handle) to another tag. `name` is mandatory and accepts a single
     value; the other tags accept multiple values.
--   Highlights duplicated values (⚠ *Duplicado*), empty `name`, and
-    values that look like street names when working with places.
+-   Highlights duplicated values (⚠ *Duplicado*) and an empty `name`.
 -   **Selecionar trechos + zoom:** selects only the objects of the same
     type with identical name tags and zooms to them.
 -   **Copiar nome para a ferramenta web:** copies the current `name` to
@@ -125,11 +125,13 @@ Reorganizes name tags of the selected objects in a card-based dialog.
 -   *Restaurar* reverts to the original tags; *Aplicar* writes a single
     undoable command.
 
-### 5. Postal Code (CEP) Organizer (`CNEFE 2022 > Organizar de múltiplos CEPs por via`)
+### 5. Postal Code (CEP) Organizer (`CNEFE 2022 > Organizador de múltiplos CEPs por via`)
 
 A non-modal dialog that writes postal-code tags on the selected
-`highway=*` ways (non-highway objects in the selection are ignored). A
-live preview shows exactly which tags will be written or updated;
+`highway=*` ways. It is enabled when every selected object is a highway
+way with the same `name`. **Ler da seleção** reloads the values after you
+change the selection (non-highway objects are then ignored). A live
+preview shows exactly which tags will be written or updated;
 existing unrelated tags are never erased.
 
 -   **Tab 1 --- Geral:** `postal_code`, with several CEPs separated by
@@ -143,10 +145,13 @@ existing unrelated tags are never erased.
     `postal_code:right`, relative to the way direction. Focusing a field
     highlights the corresponding side on the map, and **Inverter Left ↔
     Right** swaps the values.
+-   **Combining schemes:** by default only the tags of the active tab
+    are written. Check **Permitir combinar múltiplas tags de CEP
+    simultaneamente** to write more than one scheme at once.
 -   **`source:*` tags:** optionally filled automatically for each
     postal-code tag (default value `CNEFE 2022 / IBGE`).
 -   Warns when a CEP does not have 8 digits (it is still saved) and when
-    more than one scheme is active at the same time.
+    more than one scheme is being combined.
 -   Includes a link to the CEP manual
     (`https://cnefe.mapaslivre.com.br/tutoriais/pdf/ceps_manual.pdf`).
 
@@ -171,15 +176,16 @@ Downloads data for a whole municipality in one step.
 
 ### 7. Selection Highlight (`CNEFE 2022 > Destacar selecionados automaticamente`)
 
-A toggle (menu item and toolbar button, **on by default**). While
-something is selected, it automatically activates the map paint style
+A toggle (menu item and toolbar button, **off each time JOSM starts**).
+While it is on and something is selected, it automatically activates the map paint style
 *"CNEFE - Destaca selecionados, esmaece os demais"*, which highlights the
-selected objects and fades everything else; the style is deactivated
-again when the selection is cleared.
+selected objects and fades everything else, and zooms to the selection;
+the style is deactivated again when the selection is cleared.
 
 The plugin also installs its bundled `.mapcss` styles in JOSM's map
 paint preferences (initially **disabled**), so they can be enabled from
-the Map Paint panel when needed.
+the Map Paint panel when needed. It also adds JOSM's **Coloured
+Streets** style to that list, inactive, if it is not there yet.
 
 ### 8. Copy `name=*` from Background Layer (`CNEFE 2022 > Copiar name=* da camada de fundo`)
 
@@ -203,6 +209,11 @@ The plugin can add/update an imagery layer named **CNEFE 2022 / IBGE**
     updated automatically (`z={z}` is converted to `z={zoom}`).
 -   Runs at JOSM startup when **auto-sync is enabled** (default), or on
     demand with **Sincronizar agora** in the settings.
+-   It also syncs when the CNEFE layer is added and no check has been
+    made yet in the session.
+-   Access to the MVT layer requires approval. If it is not granted, a
+    notification explains why (for example, asking you to contribute in
+    the *Logradouros* tool to unlock it).
 -   The account is detected from JOSM's authentication (OAuth 1.0a,
     OAuth 2.0 or basic auth). If it cannot be confirmed, check
     **Manage accounts** or **Edit > Preferences (F12) > OSM Connection**.
@@ -248,11 +259,35 @@ installed one. The update is applied the next time JOSM starts, and a
 notification asks you to restart JOSM. You can also trigger it with
 **Verificar agora** in the settings.
 
+### 13. Turn the Plugin On or Off (`CNEFE 2022 > Ligar/Desligar plugin`)
+
+A highlighted checkbox in the menu. Turning it off disables the other
+menu entries (including the settings and About), removes the CNEFE
+toolbar buttons and preset filters, and switches off the toggle modes.
+Turning it on restores them and syncs the MVT token again (if auto-sync
+is enabled). The choice is remembered between sessions. The Validator
+tests and the real-time place monitor are not controlled by this switch.
+
+### 14. Preferences Backup
+
+As a safety net, the plugin copies JOSM's `preferences.xml` inside the
+preferences folder:
+
+-   `preferences_antes_cnefe.xml`: created once, the first time a version
+    with this feature runs.
+-   `preferences_ultimo_cnefe.xml`: overwritten at every JOSM startup.
+
+### 15. About (`CNEFE 2022 > Sobre o plugin CNEFE 2022 para OpenStreetMap`)
+
+Shows the plugin version and credits, with a link to report problems and
+suggestions on
+[GitHub Issues](https://github.com/santamariense/ibgecnefe2022toosm/issues/new?labels=josm%20plugin%20cnefe).
+
 ------------------------------------------------------------------------
 
 ## Configuration
 
-Open **CNEFE 2022 \> Configurações do CNEFE 2022...** in JOSM's top menu
+Open **CNEFE 2022 \> Configurações do Plugin CNEFE 2022...** in JOSM's top menu
 bar to customize:
 
 | Setting | Preference Key | Default | Description |
@@ -261,15 +296,22 @@ bar to customize:
 | **Place Duplicate Radius** | `plugins.cnefe.places.far_meters` | `3000` m | Search radius (100--100,000 m) for duplicate/similar `place=*` names. |
 | **Real-Time Place Alerts** | `plugins.cnefe.places.live` | `true` | Enables live notifications while editing places. |
 | **Require Single IBGE Tag** | `plugins.cnefe.require.ibge.102.103` | `true` | Restricts Rules 102 & 103 to pairs where only one object has `IBGE:COD_UNICO_ENDERECO`. |
-| **Check Duplicate IBGE IDs** | `plugins.cnefe.check.duplicate.ibge` | `false` | Enables Rule 101 and the CNEFE ID conflict resolution dialog. |
+| **Check Duplicate IBGE IDs** | `plugins.cnefe.check.duplicate.ibge` | `false` | Enables Rule 101 and the CNEFE ID conflict resolution dialog. Switched off again at every JOSM startup. |
 | **MVT layer URL** | `plugins.cnefe.mvt.url` | *(empty)* | URL of the CNEFE 2022 / IBGE vector tile layer; filled automatically by the token sync. |
 | **Auto-sync MVT token** | `plugins.cnefe.mvt.auto_sync` | `true` | Syncs the token and updates the MVT layer when JOSM starts. |
 | **Auto-update plugin** | `plugins.cnefe.auto.update` | `true` | Checks for and downloads new plugin versions when JOSM starts. |
 
-Other preferences remembered by the plugin: `cnefe.selectionHighlight.enabled`
-(selection highlight toggle, default `true`) and the `cnefe.overpass.*`
-keys (last municipality, state, server, timeout, selected layers and
-merge option).
+The settings dialog also lets you:
+
+-   **Choose the toolbar buttons** to display, one checkbox per action
+    (all enabled by default; saved in
+    `plugins.cnefe.toolbar.enabled.ids`).
+-   **Restaurar configurações iniciais:** reset the settings above and the
+    toolbar buttons to their defaults and turn the plugin on.
+
+Other preferences remembered by the plugin: `cnefe.plugin.enabled`
+(plugin on/off, default `true`) and the `cnefe.overpass.*` keys (last
+municipality, state, server, timeout, selected layers and merge option).
 
 ------------------------------------------------------------------------
 

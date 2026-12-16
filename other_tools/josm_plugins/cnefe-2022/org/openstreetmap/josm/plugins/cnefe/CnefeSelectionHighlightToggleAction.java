@@ -1,7 +1,6 @@
 package org.openstreetmap.josm.plugins.cnefe;
 
 import org.openstreetmap.josm.actions.ToggleAction;
-import org.openstreetmap.josm.spi.preferences.Config;
 import org.openstreetmap.josm.tools.Shortcut;
 
 import java.awt.event.ActionEvent;
@@ -9,7 +8,6 @@ import java.awt.event.KeyEvent;
 
 public class CnefeSelectionHighlightToggleAction extends ToggleAction {
 
-    private static final String PREF_KEY = "cnefe.selectionHighlight.enabled";
     private static final CnefeSelectionHighlightToggleAction INSTANCE = new CnefeSelectionHighlightToggleAction();
 
     private CnefeSelectionHighlightToggleAction() {
@@ -26,21 +24,29 @@ public class CnefeSelectionHighlightToggleAction extends ToggleAction {
             true
         );
 
-        boolean initialEnabled = Config.getPref().getBoolean(PREF_KEY, true);
-        setSelected(initialEnabled);
-        notifySelectedState();
-        CnefeSelectionHighlightManager.getInstance().setEnabled(initialEnabled);
+        // Sempre inicia desligado ao abrir/religar o JOSM
+        forceState(false);
     }
 
     public static CnefeSelectionHighlightToggleAction getInstance() {
         return INSTANCE;
     }
 
+    public void forceState(boolean enabled) {
+        boolean effective = enabled && CnefePlugin.isPluginEnabled();
+        setSelected(effective);
+        notifySelectedState();
+        CnefeSelectionHighlightManager.getInstance().setEnabled(effective);
+    }
+
     @Override
     public void actionPerformed(ActionEvent e) {
+        if (!CnefePlugin.isPluginEnabled()) {
+            forceState(false);
+            return;
+        }
         toggleSelectedState(e);
         boolean enabled = isSelected();
-        Config.getPref().putBoolean(PREF_KEY, enabled);
         notifySelectedState();
         CnefeSelectionHighlightManager.getInstance().setEnabled(enabled);
     }

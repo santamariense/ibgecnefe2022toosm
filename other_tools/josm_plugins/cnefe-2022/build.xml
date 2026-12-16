@@ -52,9 +52,9 @@
                 <attribute name="Plugin-Date" value="${build.tstamp}"/>
                 <attribute name="Plugin-Mainversion" value="18000"/>
                 <attribute name="Plugin-Description" value="In Brazil: Tools for mapping, validating, merging, and resolving address and place conflicts in OpenStreetMap using CNEFE 2022 / IBGE data. Docs: ${docs.url}"/>
-                <attribute name="pt_BR_Plugin-Description" value="Ferramentas para mapeamento, validacao, mesclagem e resolucao de conflitos de enderecos e lugares no OpenStreetMap com dados do CNEFE 2022 / IBGE. Docs: ${docs.url}"/>
-                <attribute name="pt_Plugin-Description" value="Ferramentas para mapeamento, validacao, mesclagem e resolucao de conflitos de enderecos e lugares no OpenStreetMap com dados do CNEFE 2022 / IBGE. Docs: ${docs.url}"/>
-                <attribute name="es_Plugin-Description" value="Herramientas para el mapeo, validacion, fusion y resolucion de conflictos de direcciones y lugares en OpenStreetMap con datos del CNEFE 2022 / IBGE. Docs: ${docs.url}"/>
+                <attribute name="pt_BR_Plugin-Description" value="No Brasil: Ferramentas para mapeamento, validacao, mesclagem e resolucao de conflitos de enderecos e lugares no OpenStreetMap com dados do CNEFE 2022 / IBGE. Docs: ${docs.url}"/>
+                <attribute name="pt_Plugin-Description" value="No Brasil: Ferramentas para mapeamento, validacao, mesclagem e resolucao de conflitos de enderecos e lugares no OpenStreetMap com dados do CNEFE 2022 / IBGE. Docs: ${docs.url}"/>
+                <attribute name="es_Plugin-Description" value="En Brasil: Herramientas para el mapeo, validacion, fusion y resolucion de conflictos de direcciones y lugares en OpenStreetMap con datos del CNEFE 2022 / IBGE. Docs: ${docs.url}"/>
             </manifest>
         </jar>
     </target>

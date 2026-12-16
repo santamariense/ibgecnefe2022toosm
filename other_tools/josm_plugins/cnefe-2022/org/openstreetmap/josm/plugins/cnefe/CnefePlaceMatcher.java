@@ -18,7 +18,7 @@ import java.util.Set;
 public final class CnefePlaceMatcher {
 
     public enum MatchLevel {
-        DUPLICATE("Nome idêntico"),
+        DUPLICATE("Nome idêntico/similar"),
         SIMILAR("Nome similar");
 
         private final String label;

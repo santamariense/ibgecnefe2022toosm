@@ -12,6 +12,7 @@ import java.awt.event.ActionEvent;
 import java.awt.event.KeyEvent;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
@@ -39,7 +40,7 @@ public class CnefeNameOrganizerAction extends JosmAction {
         super(
             "Organizador de nomes",
             "name_sign",
-            "Organiza nomes de ruas (type:way highway=*) ou lugares (place=*) com as mesmas tags de nome",
+            "Organiza nomes de ruas (type:way highway=*) com a mesma tag name=*",
             Shortcut.registerShortcut(
                 "cnefe:nameOrganizer",
                 "CNEFE: Organizador de nomes",
@@ -48,6 +49,7 @@ public class CnefeNameOrganizerAction extends JosmAction {
             ),
             true
         );
+        setEnabled(false);
     }
 
     public static CnefeNameOrganizerAction getInstance() {
@@ -96,87 +98,52 @@ public class CnefeNameOrganizerAction extends JosmAction {
         return true;
     }
 
-    private static ScopeType detectScope(OsmPrimitive prim) {
-        boolean isStreetWay = (prim instanceof Way) && hasNonEmptyTag(prim, "highway");
-        boolean isPlace = hasNonEmptyTag(prim, "place");
+    private static boolean isValidStreetNameSelection(Collection<? extends OsmPrimitive> selection) {
+        if (!CnefePlugin.isPluginEnabled() || selection == null || selection.isEmpty()) {
+            return false;
+        }
 
-        if (isStreetWay && !isPlace) {
-            return ScopeType.STREETS_HIGHWAY;
+        String expectedName = null;
+        for (OsmPrimitive prim : selection) {
+            if (!(prim instanceof Way) || prim.isDeleted()) {
+                return false;
+            }
+            if (!hasNonEmptyTag(prim, "highway") || !hasNonEmptyTag(prim, "name")) {
+                return false;
+            }
+            String currentName = normalizeTagForComparison(prim.get("name"));
+            if (currentName == null) {
+                return false;
+            }
+            if (expectedName == null) {
+                expectedName = currentName;
+            } else if (!Objects.equals(expectedName, currentName)) {
+                return false;
+            }
         }
-        if (isPlace && !isStreetWay) {
-            return ScopeType.PLACES;
-        }
-        return null;
+        return true;
+    }
+
+    @Override
+    protected void updateEnabledState(Collection<? extends OsmPrimitive> selection) {
+        setEnabled(isValidStreetNameSelection(selection));
     }
 
     @Override
     public void actionPerformed(ActionEvent e) {
         List<OsmPrimitive> selected = getSelectedPrimitives();
-        if (selected.isEmpty()) {
+        if (!isValidStreetNameSelection(selected)) {
+            setEnabled(false);
             JOptionPane.showMessageDialog(
                 MainApplication.getMainFrame(),
-                "Selecione 1 ou mais objetos: todos type:way com highway=* ou todos com place=* (com as mesmas tags de nome).",
-                "CNEFE 2022 - Organizador de Nomes",
-                JOptionPane.INFORMATION_MESSAGE
-            );
-            return;
-        }
-
-        ScopeType firstScope = detectScope(selected.get(0));
-        if (firstScope == null) {
-            JOptionPane.showMessageDialog(
-                MainApplication.getMainFrame(),
-                "Esta ferramenta aplica-se apenas a:\n" +
-                "• Todos type:way com highway=*\n" +
-                "• Ou todos com place=*",
+                "Selecione uma type:way com highway=* e name=*, ou várias delas com a mesma tag name=*.",
                 "CNEFE 2022 - Organizador de Nomes",
                 JOptionPane.WARNING_MESSAGE
             );
             return;
         }
 
-        for (int i = 1; i < selected.size(); i++) {
-            OsmPrimitive other = selected.get(i);
-            if (!matchesScope(other, firstScope)) {
-                JOptionPane.showMessageDialog(
-                    MainApplication.getMainFrame(),
-                    "Todos os objetos selecionados devem pertencer ao mesmo grupo:\n" +
-                    "• Todos type:way com highway=*\n" +
-                    "• Ou todos com place=*",
-                    "CNEFE 2022 - Organizador de Nomes",
-                    JOptionPane.WARNING_MESSAGE
-                );
-                return;
-            }
-        }
-
-        if (selected.size() > 1) {
-            OsmPrimitive reference = selected.get(0);
-            for (int i = 1; i < selected.size(); i++) {
-                OsmPrimitive other = selected.get(i);
-                for (String tag : NAME_TAGS) {
-                    String refVal = normalizeTagForComparison(reference.get(tag));
-                    String otherVal = normalizeTagForComparison(other.get(tag));
-                    if (!Objects.equals(refVal, otherVal)) {
-                        JOptionPane.showMessageDialog(
-                            MainApplication.getMainFrame(),
-                            String.format(
-                                "Os objetos selecionados devem ter as mesmas tags de nome.\n" +
-                                "Diferença na tag '%s' entre %s #%d e %s #%d.",
-                                tag,
-                                reference.getType().getAPIName(), reference.getId(),
-                                other.getType().getAPIName(), other.getId()
-                            ),
-                            "CNEFE 2022 - Organizador de Nomes",
-                            JOptionPane.WARNING_MESSAGE
-                        );
-                        return;
-                    }
-                }
-            }
-        }
-
-        CnefeNameOrganizerDialog dialog = new CnefeNameOrganizerDialog(selected, firstScope);
+        CnefeNameOrganizerDialog dialog = new CnefeNameOrganizerDialog(selected, ScopeType.STREETS_HIGHWAY);
         dialog.setVisible(true);
     }
 

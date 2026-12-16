@@ -496,4 +496,11 @@ public class CnefeCopyNameFromBackgroundAction extends ToggleAction {
             }
         }
     }
+    
+    public void forceState(boolean active) {
+        boolean effective = active && CnefePlugin.isPluginEnabled();
+        setSelected(effective);
+        notifySelectedState();
+        applyModeState(effective);
+    }
 }

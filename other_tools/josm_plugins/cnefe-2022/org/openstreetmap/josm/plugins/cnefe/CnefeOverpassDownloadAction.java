@@ -487,11 +487,11 @@ public class CnefeOverpassDownloadAction extends JosmAction {
         sb.append("[out:xml][timeout:").append(timeoutSec).append("];\n");
         sb.append("area[\"boundary\"=\"administrative\"][\"admin_level\"=\"4\"][\"ISO3166-2\"=\"BR-")
           .append(safeUf).append("\"]->.estado;\n");
-        sb.append("area[\"boundary\"=\"administrative\"][\"admin_level\"=\"8\"][\"name\"~\"^")
-          .append(safeMun).append("$\",i](area.estado)->.municipio;\n");
+        sb.append("rel[\"boundary\"=\"administrative\"][\"admin_level\"=\"8\"][\"name\"~\"^")
+          .append(safeMun).append("$\",i](area.estado)->.rel_municipio;\n");
+        sb.append(".rel_municipio map_to_area->.municipio;\n");
         sb.append("(\n");
-        sb.append("  rel[\"boundary\"=\"administrative\"][\"admin_level\"=\"8\"][\"name\"~\"^")
-          .append(safeMun).append("$\",i](area.estado);\n");
+        sb.append("  rel.rel_municipio;\n");
         if (includePlace) {
             sb.append("  node[\"place\"](area.municipio);\n");
         }
