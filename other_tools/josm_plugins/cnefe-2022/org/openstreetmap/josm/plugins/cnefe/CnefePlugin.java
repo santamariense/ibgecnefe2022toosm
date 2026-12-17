@@ -183,6 +183,7 @@ public class CnefePlugin extends Plugin {
                 if (pluginEnabled) {
                     applyYellowStyleToCnefeButtons(toolbarActions);
                 }
+                CnefePreferencesBackup.writeLastStartupBackup();
             });
             settleTimer.setRepeats(false);
             settleTimer.start();
@@ -588,16 +589,29 @@ public class CnefePlugin extends Plugin {
         }
     }
 
+    private static boolean hasSavedToolbarPreference() {
+        if (Config.getPref() == null || Config.getPref().getKeySet() == null) {
+            return false;
+        }
+        if (!Config.getPref().getKeySet().contains(PREF_TOOLBAR)) {
+            return false;
+        }
+        List<String> existing = Config.getPref().getList(PREF_TOOLBAR, new ArrayList<>());
+        return existing != null && !existing.isEmpty();
+    }
+
     private static void removeSpecificCnefeIdsFromToolbar(Set<String> idsToRemove) {
         if (idsToRemove == null || idsToRemove.isEmpty()) {
             return;
         }
         try {
-            List<String> current = new ArrayList<>(
-                Config.getPref().getList(PREF_TOOLBAR, new ArrayList<>())
-            );
-            if (current.removeIf(item -> item != null && idsToRemove.contains(item.trim()))) {
-                Config.getPref().putList(PREF_TOOLBAR, current);
+            if (hasSavedToolbarPreference()) {
+                List<String> current = new ArrayList<>(
+                    Config.getPref().getList(PREF_TOOLBAR, new ArrayList<>())
+                );
+                if (current.removeIf(item -> item != null && idsToRemove.contains(item.trim()))) {
+                    Config.getPref().putList(PREF_TOOLBAR, current);
+                }
             }
             if (MainApplication.getMainFrame() != null) {
                 JToolBar toolBar = findMainToolBar(MainApplication.getMainFrame().getContentPane());
@@ -619,14 +633,16 @@ public class CnefePlugin extends Plugin {
                 return;
             }
 
-            List<String> current = new ArrayList<>(
-                Config.getPref().getList(PREF_TOOLBAR, new ArrayList<>())
-            );
-            boolean changed = current.removeIf(item ->
-                item != null && cnefeIdSet.contains(item.trim())
-            );
-            if (changed) {
-                Config.getPref().putList(PREF_TOOLBAR, current);
+            if (hasSavedToolbarPreference()) {
+                List<String> current = new ArrayList<>(
+                    Config.getPref().getList(PREF_TOOLBAR, new ArrayList<>())
+                );
+                boolean changed = current.removeIf(item ->
+                    item != null && cnefeIdSet.contains(item.trim())
+                );
+                if (changed) {
+                    Config.getPref().putList(PREF_TOOLBAR, current);
+                }
             }
 
             if (MainApplication.getToolbar() != null) {
@@ -708,7 +724,20 @@ public class CnefePlugin extends Plugin {
                     actionIds.add(id.trim());
                 }
             }
-            if (actionIds.isEmpty()) {
+            if (actionIds.isEmpty() || MainApplication.getToolbar() == null) {
+                return;
+            }
+
+            if (!hasSavedToolbarPreference()) {
+                int insertIdx = findInsertIndexAfterUndoRedoInGui();
+                for (String id : actionIds) {
+                    if (insertIdx >= 0) {
+                        MainApplication.getToolbar().addCustomButton(id, insertIdx, false);
+                        insertIdx++;
+                    } else {
+                        MainApplication.getToolbar().addCustomButton(id, -1, false);
+                    }
+                }
                 return;
             }
 
@@ -759,6 +788,38 @@ public class CnefePlugin extends Plugin {
             Config.getPref().putList(PREF_TOOLBAR, current);
         } catch (Throwable t) {
             Logging.warn("CNEFE 2022: falha ao posicionar botões na barra de ferramentas: " + t.getMessage());
+        }
+    }
+
+private static int findInsertIndexAfterUndoRedoInGui() {
+        try {
+            if (MainApplication.getMainFrame() == null) {
+                return -1;
+            }
+            JToolBar toolBar = findMainToolBar(MainApplication.getMainFrame().getContentPane());
+            if (toolBar == null) {
+                return -1;
+            }
+            Component[] comps = toolBar.getComponents();
+            int undoIdx = -1;
+            for (int i = 0; i < comps.length; i++) {
+                if (comps[i] instanceof AbstractButton) {
+                    Action act = ((AbstractButton) comps[i]).getAction();
+                    if (act != null) {
+                        Object tb = act.getValue("toolbar");
+                        String id = tb != null ? tb.toString().trim() : "";
+                        if ("redo".equalsIgnoreCase(id)) {
+                            return i + 1;
+                        }
+                        if ("undo".equalsIgnoreCase(id)) {
+                            undoIdx = i + 1;
+                        }
+                    }
+                }
+            }
+            return undoIdx;
+        } catch (Throwable t) {
+            return -1;
         }
     }
 
